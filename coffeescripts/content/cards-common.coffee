@@ -21417,7 +21417,6 @@ exportObj.basicCardData = ->
             standard: true
             unique: true
             slot: "Gunner"
-            charge: 2
         }
         {
             name: "Dedicated Gunners (EoD)"
