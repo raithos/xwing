@@ -4097,6 +4097,7 @@ class Ship
             @builder.current_squad.dirty = true
             same_ship = @pilot? and new_pilot?.ship == @pilot.ship
             old_upgrades = {}
+            old_pilot_is_sl = @pilot? and @pilot.upgrades?
             if same_ship and not @pilot.upgrades?
                 # track addons and try to reassign them
                 for upgrade in @upgrades
@@ -4113,7 +4114,15 @@ class Ship
                 @setupAddons() if @pilot?
                 @copy_button.show()
                 @setShipType @pilot.ship
-                if (@pilot.autoequip? or (exportObj.ships[@pilot.ship].autoequip? and not same_ship)) and not noautoequip
+                # never use autoequip to override standard loadouts
+                if @pilot.upgrades?
+                    noautoequip = true
+                # we autoequip if either 
+                #  * the pilot says so
+                #  * or the ship says so and we changed ship type
+                #  * or the ship says so and we moved away from a standard loadout pilot.
+                # we do not autoequip, if we moved between different pilots (if the user deliberately removed the autoequipped upgrade, we assume they want it to stay removed)
+                if (@pilot.autoequip? or (exportObj.ships[@pilot.ship].autoequip? and (not same_ship or old_pilot_is_sl))) and not noautoequip
                     autoequip = (@pilot.autoequip ? []).concat(exportObj.ships[@pilot.ship].autoequip ? [])
                     for upgrade_name in autoequip
                         auto_equip_upgrade = exportObj.upgrades[upgrade_name]
