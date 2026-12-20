@@ -1897,7 +1897,7 @@ exportObj.basicCardData = ->
             hull: 6
             shields: 4
             base: "Large"
-            chassis: "Explosion with Wings"
+            chassis: "Powered Up"
             actions: [
                 "Focus"
                 "Lock"
@@ -15917,7 +15917,6 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 14
             loadout: 14
-            chassis: "Powered Up"
             keyword: ["Bad Batch"]
             slots: [
                 "Crew"
@@ -16168,7 +16167,6 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 14
             loadout: 16
-            chassis: "Powered Up"
             keyword: ["Bad Batch"]
             slots: [
                 "Crew"
@@ -16190,7 +16188,6 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 15
             loadout: 16
-            chassis: "Powered Up"
             keyword: ["Bad Batch"]
             slots: [
                 "Crew"
@@ -16210,7 +16207,6 @@ exportObj.basicCardData = ->
             skill: 2
             points: 13
             loadout: 13
-            chassis: "Powered Up"
             keyword: ["Bad Batch"]
             slots: [
                 "Crew"
