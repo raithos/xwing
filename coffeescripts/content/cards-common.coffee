@@ -16061,7 +16061,7 @@ exportObj.basicCardData = ->
             xwsaddon: "specialoperatives"
             faction: "First Order"
             ship: "First Order TIE/rb Heavy"
-            skill: 1
+            skill: 2
             points: 9
             loadout: 10
             chassis: "Automated Cannons"
