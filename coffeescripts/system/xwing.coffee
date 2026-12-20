@@ -5081,7 +5081,7 @@ class Ship
                         cleanedlist = (word.toLowerCase().replace(/\s+/g, '') for word in r[1])
                         if not (@pilot.canonical_name in cleanedlist) then return false
                     when "FactionOrKeyword"
-                        if @pilot.faction != r[2] and not @checkKeyword(r[1]) then return false
+                        if not (@pilot.faction == r[2] or @checkListForKeyword(r[1])) then return false
                     when "Base"
                         check = false
                         for b in r
@@ -5199,6 +5199,17 @@ class Ship
                 if word == keyword
                     return true
         false
+
+    checkListForKeyword: (name) ->
+        if @builder.ships?
+            for ship in @builder.ships
+                if ship.pilot?.keyword?
+                    for words in ship.pilot.keyword ? []
+                        if words == name
+                            return true
+            false
+        false
+
 
     checkListForUnique: (name) ->
         for t, things of @builder.uniques_in_use

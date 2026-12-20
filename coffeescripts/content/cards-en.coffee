@@ -1799,7 +1799,7 @@ exportObj.cardLoaders.English = () ->
            text: """While you defend or perform a primary attack, if the speed of your revealed maneuver is 3-4, you may roll 1 additional die."""
         '"Disruptor"':
            display_name: """“Disruptor”"""
-           text: """During the System Phase, you may spend 3 %CHARGE%. While all your %CHARGE% are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships may not acquire new locks on them."""
+           text: """During the System Phase, you may spend 3 %CHARGE%. While all your %CHARGE% are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships cannot acquire locks on them."""
         "Iota Squadron Pilot":
            display_name: """Iota Squadron Pilot"""
            text: """"""
@@ -3848,13 +3848,13 @@ exportObj.cardLoaders.English = () ->
            text: """While you perform a primary attack at range 2-3, you may roll 1 additional die. If you do and the attack hits, the defender suffers 1 %HIT% damage, then cancel all dice results; if the attack misses, you may perform the same attack as a bonus attack against the same target."""
         "Power Diverted":
            display_name: """Power Diverted"""
-           text: """<strong>Turrets:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform primary attacks at range 1. %LINEBREAK% After you gain a disarm token, you may flip this card. %LINEBREAK% <strong>Ordinance:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform %MISSILE% and %TORPEDO% attacks against enemies you have locked. If you do, you can only modify your dice by spending your lock. %LINEBREAK% After you gain a disarm token, you may flip this card."""
+           text: """<strong>Turrets:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform primary attacks at range 1. %LINEBREAK% After you gain a disarm token, you may flip this card. %LINEBREAK% <strong>Ordinance:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform %MISSILE% and %TORPEDO% attacks against enemies you have locked. If you do, during the Modify Dice step, you can only modify your dice by spending your lock. %LINEBREAK% After you gain a disarm token, you may flip this card."""
         "Defense-Assist MGK-300":
            display_name: """Defense-Assist MGK-300"""
            text: """While you defend, during the Neutralize Results step, if you are reinforced and the attacker is in the %FULLFRONTARC% or %FULLREARARC% matching your reinforce token, you may change 1 of the attacker's %CRIT% results to a %HIT% result."""
         "Crosshair":
            display_name: """Crosshair"""
-           text: """While you perform a primary attack against a ship you have locked, you may spend 2 %CHARGE%. While you perform a primary attack, if all your %CHARGE% are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 %EVADE% result."""
+           text: """While you perform a primary attack against a ship you have locked, before rolling dice, you may spend 2 %CHARGE%. %LINEBREAK% While you perform a primary attack, if all your %CHARGE% are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 %EVADE% result."""
         "Echo":
            display_name: """Echo"""
            text: """During the System Phase, you may spend 2 %CHARGE%. At the start of the Engagement Phase, if all your %CHARGE% are inactive, you may gain 1 strain token to jam an enemy ship at range 1 of you, or an enemy ship at range 1-3 of you that you have locked."""

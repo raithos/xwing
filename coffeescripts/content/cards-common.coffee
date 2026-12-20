@@ -8956,7 +8956,7 @@ exportObj.basicCardData = ->
             skill: 2
             ship: "TIE/vn Silencer"
             points: 13
-            loadout: 12
+            loadout: 13
             slots: [
                 "Tech"
                 "Torpedo"
@@ -15917,7 +15917,7 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 14
             loadout: 14
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
@@ -16167,7 +16167,7 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 14
             loadout: 16
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
@@ -16188,7 +16188,7 @@ exportObj.basicCardData = ->
             recurring: 1
             points: 15
             loadout: 16
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
@@ -16207,7 +16207,7 @@ exportObj.basicCardData = ->
             skill: 2
             points: 13
             loadout: 13
-            keyword: ["Bad Batch"]
+            keyword: ["Bad Batch", "Clone"]
             slots: [
                 "Crew"
                 "Crew"
