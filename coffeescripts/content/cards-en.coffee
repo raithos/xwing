@@ -1824,7 +1824,7 @@ exportObj.cardLoaders.English = () ->
         "Wrecker":
            display_name: """Wrecker"""
            text: """While you defend or perform an attack, if the attack range is 1, the attacker may gain 1 strain token to change 1 of their %HIT% results to a %CRIT% result."""
-        "General Grievous":
+        "General Grievous (Sheathipede)":
            display_name: """General Grievous"""
            text: """While you defend or perform an attack, if there is a friendly Droid ship at range 0-1 of the defender, that ship may suffer 1 %HIT%. If it does, you may add 1 %HIT% or 1 %EVADE% result."""
         "Kalani":
