@@ -1469,7 +1469,7 @@ class exportObj.SquadBuilder
             if @isBeta
                 @printable_container.find('.squad-name').append """ <i class="xwing-miniatures-font xwing-miniatures-font-point"></i>""" 
 
-            versioninfo = "50P-2.1.1"
+            versioninfo = "50P-2.2"
             rules = "XWA"
 
             # Version number
@@ -3489,6 +3489,15 @@ class exportObj.SquadBuilder
                     when "FactionOrUnique"
                         othertext += comma + exportObj.translate('faction', "#{r[2]}")                
                         uniquetext = exportObj.translate('restrictions', " or Squad Including") + " #{r[1]}"
+                    when "IsPilot"
+                        text += comma + exportObj.translate('restrictions', "Pilot is")
+                        commaTemp = ""
+                        for pilotName in r[1]
+                            text += commaTemp + " #{pilotName}"
+                            commaTemp = exportObj.translate('restrictions', " or ")
+                    when "FactionOrKeyword"
+                        othertext += comma + exportObj.translate('faction', "#{r[2]}")                
+                        uniquetext = exportObj.translate('restrictions', " or Squad Including") + " #{r[1]}"
                     when "Base"
                         for b, index in r
                             if b == "Base" 
@@ -3624,7 +3633,7 @@ class exportObj.SquadBuilder
 
     toXWS: ->
         # Often you will want JSON.stringify(builder.toXWS())
-        versioninfo = "50P-2.1.1"
+        versioninfo = "50P-2.2"
         rules = "XWA"
 
         xws =
@@ -4113,7 +4122,7 @@ class Ship
                 @setupAddons() if @pilot?
                 @copy_button.show()
                 @setShipType @pilot.ship
-                if (@pilot.autoequip? or (exportObj.ships[@pilot.ship].autoequip? and not same_ship)) and not noautoequip
+                if (@pilot.autoequip? or (exportObj.ships[@pilot.ship].autoequip? and not same_ship)) and not noautoequip and not @pilot.upgrades?
                     autoequip = (@pilot.autoequip ? []).concat(exportObj.ships[@pilot.ship].autoequip ? [])
                     for upgrade_name in autoequip
                         auto_equip_upgrade = exportObj.upgrades[upgrade_name]
@@ -5068,6 +5077,11 @@ class Ship
                 switch r[0]
                     when "FactionOrUnique"
                         if @pilot.faction != r[2] and not @checkListForUnique(r[1].toLowerCase().replace(/[^0-9a-z]/gi, '').replace(/\s+/g, '-')) then return false
+                    when "IsPilot"
+                        cleanedlist = (word.toLowerCase().replace(/\s+/g, '') for word in r[1])
+                        if not (@pilot.canonical_name in cleanedlist) then return false
+                    when "FactionOrKeyword"
+                        if @pilot.faction != r[2] and not @checkKeyword(r[1]) then return false
                     when "Base"
                         check = false
                         for b in r

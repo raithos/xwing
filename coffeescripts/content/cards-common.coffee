@@ -1888,6 +1888,94 @@ exportObj.basicCardData = ->
                 [ 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 ]
                 [ 0, 0, 2, 0, 0, 3, 0, 0, 0, 0 ]
             ]
+        "Omicron-class Attack Shuttle":
+            name: "Omicron-class Attack Shuttle"
+            factions: ["Scum and Villainy", "Galactic Republic"]
+            attack: 3
+            attackb: 2
+            agility: 1
+            hull: 6
+            shields: 4
+            base: "Large"
+            chassis: "Explosion with Wings"
+            actions: [
+                "Focus"
+                "Lock"
+                "R-Barrel Roll"
+                "Reinforce"
+            ]
+            maneuvers: [
+                [ 0, 0, 0, 0, 0, 0 ]
+                [ 0, 1, 1, 1, 0, 0 ]
+                [ 2, 2, 1, 2, 2, 0 ]
+                [ 3, 3, 2, 3, 3, 0 ]
+                [ 0, 0, 3, 0, 0, 3 ]
+            ]
+        "Resistance Racer":
+            name: "Resistance Racer"
+            factions: ["Resistance"]
+            attack: 2
+            agility: 2
+            hull: 6
+            shields: 0
+            actions: [
+                "Focus"
+                "Evade"
+                "Barrel Roll"
+                "Slam"
+            ]
+            maneuvers: [
+                [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 2, 1, 1, 1, 2, 0, 0, 0, 0, 0 ]
+                [ 2, 2, 1, 2, 2, 0, 0, 0, 0, 0 ]
+                [ 3, 2, 2, 2, 3, 0, 0, 0, 3, 3 ]
+                [ 0, 0, 3, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+            ]
+        "First Order TIE/rb Heavy":
+            name: "First Order TIE/rb Heavy"
+            factions: ["First Order"]
+            attackt: 2
+            agility: 1
+            hull: 6
+            shields: 2
+            base: "Medium"
+            chassis: "Automated Cannons"
+            actions: [
+                "Focus"
+                "Reinforce"
+                "Lock"
+                "R-Barrel Roll"
+            ]
+            maneuvers: [
+                [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 3, 2, 1, 2, 3, 0, 0, 0, 0, 0 ]
+                [ 2, 1, 1, 1, 2, 0, 0, 0, 0, 0 ]
+                [ 3, 2, 2, 2, 3, 0, 0, 0, 3, 3 ]
+                [ 0, 0, 2, 0, 0, 0, 0, 0, 0, 0 ]
+                [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+            ]
+        "Sheathipede I-class Shuttle":
+            name: "Sheathipede I-class Shuttle"
+            icon: "sheathipede1classshuttle"
+            factions: ["Separatist Alliance"]
+            attack: 2
+            attackb: 2
+            agility: 2
+            hull: 4
+            shields: 1
+            actions: [
+                "Focus"
+                "Coordinate"
+            ]
+            maneuvers: [
+                [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+                [ 0, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0]
+                [ 2, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+                [ 3, 2, 1, 2, 3, 3, 0, 0, 0, 0, 0, 0, 0]
+                [ 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            ]
+
 
         # Epic Section
         "CR90 Corellian Corvette":
@@ -2148,7 +2236,7 @@ exportObj.basicCardData = ->
             ship: "T-65 X-wing"
             skill: 6
             points: 14
-            loadout: 13
+            loadout: 9
             slots: [
                 "Talent"
                 "Torpedo"
@@ -2183,7 +2271,7 @@ exportObj.basicCardData = ->
             ship: "T-65 X-wing"
             skill: 3
             points: 10
-            loadout: 7
+            loadout: 8
             slots: [
                 "Torpedo"
                 "Astromech"
@@ -2326,7 +2414,7 @@ exportObj.basicCardData = ->
             ship: "TIE/ln Fighter"
             skill: 2
             points: 6
-            loadout: 4
+            loadout: 1
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -2342,18 +2430,19 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "BTL-S8 K-wing"
             skill: 4
-            points: 12
-            loadout: 16
+            points: 13
+            loadout: 23
             slots: [
                 "Talent"
                 "Torpedo"
-                "Missile"
                 "Missile"
                 "Gunner"
                 "Crew"
                 "Device"
                 "Device"
                 "Modification"
+                "Modification"
+                "Configuration"
             ]
         }
         {
@@ -2364,16 +2453,17 @@ exportObj.basicCardData = ->
             ship: "BTL-S8 K-wing"
             skill: 3
             points: 12
-            loadout: 14
+            loadout: 12
             slots: [
                 "Torpedo"
-                "Missile"
                 "Missile"
                 "Gunner"
                 "Crew"
                 "Device"
                 "Device"
                 "Modification"
+                "Modification"
+                "Configuration"
             ]
         }
         {
@@ -2387,17 +2477,18 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "BTL-S8 K-wing"
             skill: 2
-            points: 11
-            loadout: 12
+            points: 10
+            loadout: 5
             slots: [
                 "Torpedo"
-                "Missile"
                 "Missile"
                 "Gunner"
                 "Crew"
                 "Device"
                 "Device"
                 "Modification"
+                "Modification"
+                "Configuration"
             ]
         }
         {
@@ -2496,7 +2587,7 @@ exportObj.basicCardData = ->
             ship: "BTL-A4 Y-wing"
             skill: 4
             points: 9
-            loadout: 12
+            loadout: 14
             slots: [
                 "Talent"
                 "Turret"
@@ -2564,8 +2655,8 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "BTL-A4 Y-wing"
             skill: 2
-            points: 7
-            loadout: 4
+            points: 8
+            loadout: 6
             slots: [
                 "Turret"
                 "Torpedo"
@@ -2932,10 +3023,9 @@ exportObj.basicCardData = ->
             ship: "HWK-290 Light Freighter"
             skill: 2
             points: 7
-            loadout: 5
+            loadout: 4
             slots: [
                 "Crew"
-                "Device"
                 "Device"
                 "Modification"
             ]
@@ -2965,7 +3055,7 @@ exportObj.basicCardData = ->
             ship: "RZ-1 A-wing"
             skill: 3
             points: 9
-            loadout: 10
+            loadout: 11
             slots: [
                 "Talent"
                 "Missile"
@@ -2980,10 +3070,9 @@ exportObj.basicCardData = ->
             ship: "RZ-1 A-wing"
             skill: 3
             points: 8
-            loadout: 6
+            loadout: 11
             slots: [
                 "Talent"
-                "Missile"
                 "Modification"
                 "Configuration"
             ]
@@ -2995,7 +3084,7 @@ exportObj.basicCardData = ->
             ship: "RZ-1 A-wing"
             skill: 1
             points: 7
-            loadout: 1
+            loadout: 4
             slots: [
                 "Talent"
                 "Missile"
@@ -3011,7 +3100,7 @@ exportObj.basicCardData = ->
             ship: "Z-95-AF4 Headhunter"
             skill: 5
             points: 8
-            loadout: 9
+            loadout: 7
             slots: [
                 "Talent"
                 "Missile"
@@ -3138,7 +3227,7 @@ exportObj.basicCardData = ->
             skill: 3
             keyword: ["Light Side", "Jedi", "Spectre"]
             force: 2
-            points: 18
+            points: 19
             loadout: 20
             slots: [
                 "Force"
@@ -3160,7 +3249,7 @@ exportObj.basicCardData = ->
             ship: "VCX-100 Light Freighter"
             skill: 2
             points: 16
-            loadout: 12
+            loadout: 14
             keyword: ["Droid","Spectre"]
             slots: [
                 "Torpedo"
@@ -3179,8 +3268,8 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "VCX-100 Light Freighter"
             skill: 2
-            points: 15
-            loadout: 9
+            points: 16
+            loadout: 17
             slots: [
                 "Torpedo"
                 "Sensor"
@@ -3344,7 +3433,7 @@ exportObj.basicCardData = ->
             ship: "A/SF-01 B-wing"
             skill: 4
             points: 12
-            loadout: 12
+            loadout: 16
             slots: [
                 "Talent"
                 "Sensor"
@@ -3382,8 +3471,8 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "A/SF-01 B-wing"
             skill: 3
-            points: 12
-            loadout: 16
+            points: 11
+            loadout: 15
             slots: [
                 "Talent"
                 "Sensor"
@@ -3595,7 +3684,7 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "BTL-A4 Y-wing"
             skill: 4
-            points: 10
+            points: 11
             loadout: 10
             slots: [
                 "Talent"
@@ -3614,7 +3703,7 @@ exportObj.basicCardData = ->
             ship: "BTL-A4 Y-wing"
             skill: 2
             points: 9
-            loadout: 12
+            loadout: 13
             slots: [
                 "Turret"
                 "Missile"
@@ -3630,8 +3719,8 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "BTL-A4 Y-wing"
             skill: 1
-            points: 7
-            loadout: 4
+            points: 8
+            loadout: 6
             slots: [
                 "Turret"
                 "Missile"
@@ -3809,7 +3898,7 @@ exportObj.basicCardData = ->
             ship: "Fang Fighter"
             skill: 5
             points: 12
-            loadout: 8
+            loadout: 9
             keyword: ["Mandalorian"]
             slots: [
                 "Talent"
@@ -3931,8 +4020,8 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Firespray-class Patrol Craft"
             skill: 4
-            points: 15
-            loadout: 12
+            points: 16
+            loadout: 13
             slots: [
                 "Talent"
                 "Cannon"
@@ -3962,7 +4051,6 @@ exportObj.basicCardData = ->
                 "Device"
                 "Illicit"
                 "Modification"
-                "Title"
             ]
         }
         {
@@ -3990,8 +4078,8 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Firespray-class Patrol Craft"
             skill: 2
-            points: 14
-            loadout: 6
+            points: 15
+            loadout: 8
             keyword: ["Bounty Hunter"]
             slots: [
                 "Cannon"
@@ -4066,7 +4154,7 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "HWK-290 Light Freighter"
             skill: 3
-            points: 11
+            points: 12
             loadout: 8
             slots: [
                 "Talent"
@@ -4273,7 +4361,7 @@ exportObj.basicCardData = ->
             ship: "Kihraxz Fighter"
             skill: 3
             points: 10
-            loadout: 9
+            loadout: 12
             slots: [
                 "Talent"
                 "Missile"
@@ -4290,7 +4378,7 @@ exportObj.basicCardData = ->
             ship: "Kihraxz Fighter"
             skill: 2
             points: 9
-            loadout: 4
+            loadout: 6
             slots: [
                 "Missile"
                 "Illicit"
@@ -4498,7 +4586,7 @@ exportObj.basicCardData = ->
             ship: "M3-A Interceptor"
             skill: 3
             points: 8
-            loadout: 10
+            loadout: 13
             slots: [
                 "Talent"
                 "Illicit"
@@ -4514,7 +4602,7 @@ exportObj.basicCardData = ->
             ship: "M3-A Interceptor"
             skill: 2
             points: 8
-            loadout: 10
+            loadout: 13
             slots: [
                 "Illicit"
                 "Modification"
@@ -4701,7 +4789,7 @@ exportObj.basicCardData = ->
             ship: "StarViper-class Attack Platform"
             skill: 4
             points: 12
-            loadout: 18
+            loadout: 19
             slots: [
                 "Talent"
                 "Sensor"
@@ -4719,7 +4807,7 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "StarViper-class Attack Platform"
             skill: 4
-            points: 10
+            points: 11
             loadout: 10
             keyword: ["Bounty Hunter"]
             slots: [
@@ -4738,7 +4826,7 @@ exportObj.basicCardData = ->
             ship: "StarViper-class Attack Platform"
             skill: 3
             points: 11
-            loadout: 11
+            loadout: 13
             slots: [
                 "Talent"
                 "Sensor"
@@ -4755,7 +4843,7 @@ exportObj.basicCardData = ->
             ship: "StarViper-class Attack Platform"
             skill: 2
             points: 10
-            loadout: 9
+            loadout: 7
             slots: [
                 "Sensor"
                 "Tech"
@@ -4772,8 +4860,8 @@ exportObj.basicCardData = ->
             ship: "YV-666 Light Freighter"
             skill: 4
             charge: 2
-            points: 15
-            loadout: 13
+            points: 16
+            loadout: 15
             slots: [
                 "Talent"
                 "Crew"
@@ -4976,8 +5064,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "Alpha-Class Star Wing"
             skill: 3
-            points: 11
-            loadout: 19
+            points: 10
+            loadout: 17
             slots: [
                 "Talent"
                 "Sensor"
@@ -4994,7 +5082,7 @@ exportObj.basicCardData = ->
             ship: "Alpha-Class Star Wing"
             skill: 2
             points: 9
-            loadout: 9
+            loadout: 13
             slots: [
                 "Sensor"
                 "Missile"
@@ -5028,8 +5116,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "Lambda-class T-4a Shuttle"
             skill: 3
-            points: 10
-            loadout: 5
+            points: 11
+            loadout: 7
             slots: [
                 "Sensor"
                 "Cannon"
@@ -5081,8 +5169,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE Advanced v1"
             skill: 5
-            points: 13
-            loadout: 15
+            points: 12
+            loadout: 14
             force: 2
             keyword: ["Dark Side"]
             slots: [
@@ -5101,7 +5189,7 @@ exportObj.basicCardData = ->
             ship: "TIE Advanced v1"
             skill: 4
             points: 11
-            loadout: 13
+            loadout: 17
             force: 2
             keyword: ["Dark Side"]
             slots: [
@@ -5118,7 +5206,7 @@ exportObj.basicCardData = ->
             ship: "TIE Advanced v1"
             skill: 3
             points: 10
-            loadout: 13
+            loadout: 15
             force: 1
             keyword: ["Dark Side"]
             slots: [
@@ -5134,12 +5222,11 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE Advanced v1"
             skill: 3
-            points: 9
-            loadout: 10
+            points: 8
+            loadout: 8
             slots: [
                 "Talent"
                 "Sensor"
-                "Missile"
                 "Modification"
             ]
         }
@@ -5278,7 +5365,7 @@ exportObj.basicCardData = ->
             ship: "TIE/in Interceptor"
             skill: 4
             points: 9
-            loadout: 6
+            loadout: 8
             slots: [
                 "Talent"
                 "Modification"
@@ -5292,7 +5379,7 @@ exportObj.basicCardData = ->
             ship: "TIE/in Interceptor"
             skill: 1
             points: 8
-            loadout: 1
+            loadout: 2
             slots: [
                 "Modification"
                 "Configuration"
@@ -5366,7 +5453,7 @@ exportObj.basicCardData = ->
             ship: "TIE/ag Aggressor"
             skill: 4
             points: 9
-            loadout: 15
+            loadout: 17
             slots: [
                 "Talent"
                 "Sensor"
@@ -5385,7 +5472,7 @@ exportObj.basicCardData = ->
             ship: "TIE/ag Aggressor"
             skill: 2
             points: 9
-            loadout: 17
+            loadout: 19
             slots: [
                 "Sensor"
                 "Turret"
@@ -5402,7 +5489,7 @@ exportObj.basicCardData = ->
             ship: "TIE/ag Aggressor"
             skill: 3
             points: 8
-            loadout: 9
+            loadout: 10
             slots: [
                 "Talent"
                 "Sensor"
@@ -5420,12 +5507,10 @@ exportObj.basicCardData = ->
             ship: "TIE/ag Aggressor"
             skill: 2
             points: 7
-            loadout: 6
+            loadout: 8
             slots: [
                 "Sensor"
                 "Turret"
-                "Missile"
-                "Missile"
                 "Gunner"
                 "Modification"
             ]
@@ -5606,7 +5691,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE/ph Phantom"
             skill: 4
-            points: 13
+            points: 12
             loadout: 15
             slots: [
                 "Talent"
@@ -5660,6 +5745,7 @@ exportObj.basicCardData = ->
                 "Talent"
                 "Torpedo"
                 "Missile"
+                "Gunner"
                 "Device"
                 "Device"
                 "Modification"
@@ -5678,6 +5764,7 @@ exportObj.basicCardData = ->
                 "Talent"
                 "Torpedo"
                 "Missile"
+                "Gunner"
                 "Device"
                 "Device"
                 "Modification"
@@ -5696,6 +5783,7 @@ exportObj.basicCardData = ->
                 "Talent"
                 "Torpedo"
                 "Missile"
+                "Gunner"
                 "Device"
                 "Device"
                 "Modification"
@@ -5742,7 +5830,7 @@ exportObj.basicCardData = ->
             ship: "TIE/sa Bomber"
             skill: 2
             points: 8
-            loadout: 8
+            loadout: 11
             slots: [
                 "Torpedo"
                 "Missile"
@@ -5758,11 +5846,12 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE/sk Striker"
             skill: 4
-            points: 10
-            loadout: 12
+            points: 9
+            loadout: 7
             slots: [
                 "Gunner"
                 "Device"
+                "Modification"
             ]
         }
         {
@@ -5788,8 +5877,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE/sk Striker"
             skill: 5
-            points: 11
-            loadout: 19
+            points: 10
+            loadout: 15
             slots: [
                 "Talent"
                 "Gunner"
@@ -5805,7 +5894,7 @@ exportObj.basicCardData = ->
             ship: "TIE/sk Striker"
             skill: 3
             points: 9
-            loadout: 10
+            loadout: 12
             slots: [
                 "Talent"
                 "Gunner"
@@ -5835,7 +5924,7 @@ exportObj.basicCardData = ->
             ship: "VT-49 Decimator"
             skill: 5
             points: 19
-            loadout: 27
+            loadout: 29
             slots: [
                 "Talent"
                 "Torpedo"
@@ -5876,7 +5965,7 @@ exportObj.basicCardData = ->
             ship: "VT-49 Decimator"
             skill: 2
             points: 16
-            loadout: 9
+            loadout: 12
             slots: [
                 "Torpedo"
                 "Crew"
@@ -5958,7 +6047,7 @@ exportObj.basicCardData = ->
             recurring: 1
             charge: 1
             points: 6
-            loadout: 2
+            loadout: 1
             slots: [
                 "Modification"
             ]
@@ -5970,8 +6059,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE/ln Fighter"
             skill: 4
-            points: 9
-            loadout: 17
+            points: 8
+            loadout: 15
             slots: [
                 "Talent"
                 "Sensor"
@@ -6005,7 +6094,7 @@ exportObj.basicCardData = ->
             ship: "TIE/ln Fighter"
             skill: 4
             points: 8
-            loadout: 11
+            loadout: 12
             slots: [
                 "Talent"
                 "Sensor"
@@ -6021,8 +6110,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE/ln Fighter"
             skill: 3
-            points: 8
-            loadout: 11
+            points: 7
+            loadout: 8
             slots: [
                 "Talent"
                 "Modification"
@@ -6036,8 +6125,9 @@ exportObj.basicCardData = ->
             ship: "TIE/ln Fighter"
             skill: 2
             points: 8
-            loadout: 9
+            loadout: 14
             slots: [
+                "Modification"
                 "Modification"
             ]
         }
@@ -6048,10 +6138,9 @@ exportObj.basicCardData = ->
             ship: "TIE/ln Fighter"
             skill: 3
             points: 6
-            loadout: 4
+            loadout: 5
             slots: [
                 "Talent"
-                "Modification"
             ]
         }
         {
@@ -6060,8 +6149,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE/ln Fighter"
             skill: 2
-            points: 5
-            loadout: 0
+            points: 6
+            loadout: 6
             slots: [
                 "Modification"
             ]
@@ -6084,7 +6173,7 @@ exportObj.basicCardData = ->
             ship: "HWK-290 Light Freighter"
             skill: 1
             points: 7
-            loadout: 5
+            loadout: 4
             slots: [
                 "Crew"
                 "Device"
@@ -6126,11 +6215,10 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 6
             points: 10
-            loadout: 9
+            loadout: 10
             slots: [
                 "Talent"
                 "Sensor"
-                "Missile"
                 "Tech"
                 "Modification"
                 "Modification"
@@ -6148,7 +6236,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 2
             points: 8
-            loadout: 9
+            loadout: 13
             slots: [
                 "Talent"
                 "Sensor"
@@ -6265,7 +6353,7 @@ exportObj.basicCardData = ->
             ship: "TIE/sf Fighter"
             skill: 4
             points: 11
-            loadout: 15
+            loadout: 17
             slots: [
                 "Talent"
                 "Sensor"
@@ -6331,7 +6419,7 @@ exportObj.basicCardData = ->
             ship: "Scavenged YT-1300"
             skill: 6
             points: 18
-            loadout: 19
+            loadout: 20
             slots: [
                 "Talent"
                 "Missile"
@@ -6405,7 +6493,7 @@ exportObj.basicCardData = ->
             ship: "Modified TIE/ln Fighter"
             skill: 3
             points: 8
-            loadout: 11
+            loadout: 12
             slots: [
                 "Talent"
                 "Modification"
@@ -6631,7 +6719,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 4
             points: 10
-            loadout: 14
+            loadout: 16
             slots: [
                 "Talent"
                 "Sensor"
@@ -6663,7 +6751,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 4
             points: 8
-            loadout: 10
+            loadout: 12
             slots: [
                 "Talent"
                 "Sensor"
@@ -6679,7 +6767,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 1
             points: 7
-            loadout: 5
+            loadout: 7
             slots: [ 
                 "Sensor"
                 "Tech"
@@ -6712,7 +6800,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 3
             points: 8
-            loadout: 9
+            loadout: 11
             slots: [
                 "Talent"
                 "Sensor"
@@ -6753,7 +6841,7 @@ exportObj.basicCardData = ->
             ship: "RZ-2 A-wing"
             skill: 4
             points: 9
-            loadout: 10
+            loadout: 12
             slots: [
                 "Talent"
                 "Talent"
@@ -6769,8 +6857,8 @@ exportObj.basicCardData = ->
             faction: "Resistance"
             ship: "RZ-2 A-wing"
             skill: 3
-            points: 10
-            loadout: 15
+            points: 9
+            loadout: 12
             slots: [
                 "Talent"
                 "Talent"
@@ -6852,7 +6940,7 @@ exportObj.basicCardData = ->
             skill: 4
             force: 1
             points: 10
-            loadout: 10
+            loadout: 12
             keyword: ["Jedi","Light Side"]
             slots: [
                 "Force"
@@ -6871,7 +6959,7 @@ exportObj.basicCardData = ->
             skill: 3
             force: 2
             points: 10
-            loadout: 8
+            loadout: 11
             keyword: ["Jedi","Light Side"]
             slots: [
                 "Force"
@@ -7004,7 +7092,7 @@ exportObj.basicCardData = ->
             faction: "First Order"
             ship: "TIE/vn Silencer"
             skill: 3
-            points: 14
+            points: 13
             loadout: 17
             slots: [
                 "Tech"
@@ -7022,7 +7110,7 @@ exportObj.basicCardData = ->
             ship: "TIE/vn Silencer"
             skill: 4
             points: 13
-            loadout: 10
+            loadout: 12
             slots: [
                 "Talent"
                 "Tech"
@@ -7071,7 +7159,7 @@ exportObj.basicCardData = ->
             ship: "TIE/vn Silencer"
             skill: 4
             points: 12
-            loadout: 7
+            loadout: 10
             slots: [
                 "Talent"
                 "Tech"
@@ -7259,7 +7347,7 @@ exportObj.basicCardData = ->
             ship: "T-70 X-wing"
             skill: 4
             points: 12
-            loadout: 11
+            loadout: 12
             slots: [
                 "Talent"
                 "Astromech"
@@ -7313,7 +7401,7 @@ exportObj.basicCardData = ->
             ship: "RZ-2 A-wing"
             skill: 3
             points: 9
-            loadout: 10
+            loadout: 11
             slots: [
                 "Talent"
                 "Talent"
@@ -7329,11 +7417,10 @@ exportObj.basicCardData = ->
             ship: "RZ-2 A-wing"
             skill: 1
             points: 8
-            loadout: 4
+            loadout: 6
             slots: [
                 "Talent"
                 "Tech"
-                "Missile"
                 "Modification"
             ]
         }
@@ -7541,8 +7628,8 @@ exportObj.basicCardData = ->
             ship: "Delta-7 Aethersprite"
             skill: 4
             force: 3
-            points: 10
-            loadout: 8
+            points: 11
+            loadout: 9
             keyword: ["Jedi","Light Side"]
             slots: [
                 "Force"
@@ -7561,7 +7648,7 @@ exportObj.basicCardData = ->
             ship: "V-19 Torrent Starfighter"
             skill: 4
             points: 7
-            loadout: 7
+            loadout: 9
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -7577,8 +7664,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "V-19 Torrent Starfighter"
             skill: 5
-            points: 9
-            loadout: 16
+            points: 8
+            loadout: 10
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -7595,7 +7682,7 @@ exportObj.basicCardData = ->
             ship: "V-19 Torrent Starfighter"
             skill: 3
             points: 8
-            loadout: 12
+            loadout: 16
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -7612,7 +7699,7 @@ exportObj.basicCardData = ->
             ship: "V-19 Torrent Starfighter"
             skill: 3
             points: 7
-            loadout: 7
+            loadout: 9
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -7629,7 +7716,7 @@ exportObj.basicCardData = ->
             ship: "V-19 Torrent Starfighter"
             skill: 2
             points: 8
-            loadout: 8
+            loadout: 12
             keyword: ["Clone"]
             slots: [
                 "Missile"
@@ -7643,12 +7730,11 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "V-19 Torrent Starfighter"
             skill: 3
-            points: 9
-            loadout: 12
+            points: 7
+            loadout: 10
             keyword: ["Clone"]
             slots: [
                 "Talent"
-                "Missile"
                 "Missile"
                 "Modification"
                 "Modification"
@@ -7664,7 +7750,6 @@ exportObj.basicCardData = ->
             loadout: 2
             keyword: ["Clone"]
             slots: [
-                "Talent"
                 "Missile"
                 "Modification"
                 "Modification"
@@ -7679,7 +7764,7 @@ exportObj.basicCardData = ->
             skill: 4
             force: 1
             points: 9
-            loadout: 9
+            loadout: 10
             keyword: ["Light Side"]
             slots: [
                 "Force"
@@ -7698,7 +7783,7 @@ exportObj.basicCardData = ->
             ship: "Naboo Royal N-1 Starfighter"
             skill: 2
             points: 7
-            loadout: 3
+            loadout: 4
             slots: [
                 "Talent"
                 "Torpedo"
@@ -7732,12 +7817,13 @@ exportObj.basicCardData = ->
             skill: 3
             max_per_squad: 3
             keyword: ["Droid"]
-            points: 9
-            loadout: 9
+            points: 8
+            loadout: 7
             slots: [
                 "Device"
                 "Device"
                 "Modification"
+                "Configuration"
             ]
         }
         {
@@ -7748,10 +7834,11 @@ exportObj.basicCardData = ->
             ship: "Hyena-class Droid Bomber"
             skill: 4
             points: 9
-            loadout: 12
+            loadout: 13
             keyword: ["Droid"]
             slots: [
                 "Torpedo"
+                "Missile"
                 "Device"
                 "Modification"
                 "Configuration"
@@ -7763,8 +7850,8 @@ exportObj.basicCardData = ->
             faction: "Separatist Alliance"
             ship: "Hyena-class Droid Bomber"
             skill: 3
-            points: 9
-            loadout: 14
+            points: 8
+            loadout: 11
             keyword: ["Droid"]
             slots: [
                 "Missile"
@@ -7826,7 +7913,7 @@ exportObj.basicCardData = ->
             ship: "Naboo Royal N-1 Starfighter"
             skill: 1
             points: 8
-            loadout: 4
+            loadout: 5
             applies_condition: '''Decoyed'''.canonicalize()
             slots: [
                 "Talent"
@@ -7845,8 +7932,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "Naboo Royal N-1 Starfighter"
             skill: 3
-            points: 10
-            loadout: 16
+            points: 9
+            loadout: 13
             slots: [
                 "Talent"
                 "Torpedo"
@@ -7904,7 +7991,7 @@ exportObj.basicCardData = ->
             skill: 3
             force: 3
             points: 14
-            loadout: 8
+            loadout: 10
             keyword: ["Dark Side","Sith"]
             slots: [
                 "Force"
@@ -7925,7 +8012,7 @@ exportObj.basicCardData = ->
             faction: "Separatist Alliance"
             ship: "Sith Infiltrator"
             skill: 3
-            points: 12
+            points: 11
             loadout: 7
             keyword: ["Droid"]
             slots: [
@@ -7947,7 +8034,7 @@ exportObj.basicCardData = ->
             ship: "Sith Infiltrator"
             skill: 2
             points: 12
-            loadout: 6
+            loadout: 10
             slots: [
                 "Sensor"
                 "Tech"
@@ -7999,8 +8086,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "ARC-170 Starfighter"
             skill: 3
-            points: 10
-            loadout: 4
+            points: 11
+            loadout: 7
             keyword: ["Clone"]
             slots: [
                 "Torpedo"
@@ -8156,8 +8243,8 @@ exportObj.basicCardData = ->
             faction: "Resistance"
             ship: "Resistance Transport Pod"
             skill: 1
-            points: 6
-            loadout: 5
+            points: 7
+            loadout: 8
             applies_condition: '''Compromising Intel'''.canonicalize()
             slots: [
                 "Tech"
@@ -8173,7 +8260,7 @@ exportObj.basicCardData = ->
             ship: "Resistance Transport Pod"
             skill: 3
             points: 7
-            loadout: 9
+            loadout: 11
             keyword: ["Droid"]
             slots: [
                 "Tech"
@@ -8189,7 +8276,7 @@ exportObj.basicCardData = ->
             ship: "Resistance Transport Pod"
             skill: 2
             points: 10
-            loadout: 16
+            loadout: 23
             slots: [
                 "Talent"
                 "Tech"
@@ -8205,7 +8292,7 @@ exportObj.basicCardData = ->
             ship: "Resistance Transport"
             skill: 4
             points: 11
-            loadout: 13
+            loadout: 15
             slots: [
                 "Talent"
                 "Tech"
@@ -8226,7 +8313,7 @@ exportObj.basicCardData = ->
             ship: "Resistance Transport"
             skill: 2
             points: 9
-            loadout: 12
+            loadout: 14
             slots: [
                 "Tech"
                 "Cannon"
@@ -8243,8 +8330,8 @@ exportObj.basicCardData = ->
             faction: "Separatist Alliance"
             ship: "Nantex-Class Starfighter"
             skill: 3
-            points: 9
-            loadout: 5
+            points: 8
+            loadout: 4
             slots: [
                 "Talent"
                 "Talent"
@@ -8365,7 +8452,7 @@ exportObj.basicCardData = ->
             ship: "BTL-B Y-wing"
             skill: 3
             points: 9
-            loadout: 13
+            loadout: 11
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -8384,7 +8471,7 @@ exportObj.basicCardData = ->
             ship: "BTL-B Y-wing"
             skill: 2
             points: 8
-            loadout: 9
+            loadout: 6
             keyword: ["Clone"]
             slots: [
                 "Turret"
@@ -8403,7 +8490,7 @@ exportObj.basicCardData = ->
             ship: "BTL-B Y-wing"
             skill: 2
             points: 10
-            loadout: 20
+            loadout: 22
             keyword: ["Droid"]
             slots: [
                 "Turret"
@@ -8479,8 +8566,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "BTL-B Y-wing"
             skill: 5
-            points: 11
-            loadout: 19
+            points: 10
+            loadout: 15
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -8783,8 +8870,8 @@ exportObj.basicCardData = ->
             unique: true
             skill: 6
             ship: "TIE/ba Interceptor"
-            points: 13
-            loadout: 14
+            points: 14
+            loadout: 18
             slots: [
                 "Talent"
                 "Talent"
@@ -8819,7 +8906,7 @@ exportObj.basicCardData = ->
             unique: true
             skill: 4
             ship: "TIE/ba Interceptor"
-            points: 10
+            points: 11
             loadout: 10
             slots: [
                 "Talent"
@@ -8836,7 +8923,7 @@ exportObj.basicCardData = ->
             skill: 3
             ship: "TIE/ba Interceptor"
             points: 9
-            loadout: 5
+            loadout: 3
             slots: [
                 "Talent"
                 "Tech"
@@ -8869,7 +8956,7 @@ exportObj.basicCardData = ->
             skill: 2
             ship: "TIE/vn Silencer"
             points: 13
-            loadout: 11
+            loadout: 12
             slots: [
                 "Tech"
                 "Torpedo"
@@ -8887,8 +8974,8 @@ exportObj.basicCardData = ->
             charge: 1
             recurring: 1
             ship: "RZ-2 A-wing"
-            points: 10
-            loadout: 8
+            points: 11
+            loadout: 15
             slots: [
                 "Talent"
                 "Talent"
@@ -8905,8 +8992,8 @@ exportObj.basicCardData = ->
             unique: true
             skill: 2
             ship: "RZ-2 A-wing"
-            points: 8
-            loadout: 5
+            points: 9
+            loadout: 12
             slots: [
                 "Talent"
                 "Missile"
@@ -8984,7 +9071,7 @@ exportObj.basicCardData = ->
             skill: 4
             ship: "VCX-100 Light Freighter"
             points: 17
-            loadout: 14
+            loadout: 15
             keyword: ["Spectre"]
             slots: [
                 "Talent"
@@ -9031,7 +9118,7 @@ exportObj.basicCardData = ->
             keyword: ["Dark Side"]
             ship: "TIE Advanced v1"
             points: 11
-            loadout: 12
+            loadout: 14
             force: 2
             slots: [
                 "Force"
@@ -9084,8 +9171,8 @@ exportObj.basicCardData = ->
             unique: true
             skill: 5
             ship: "TIE/sf Fighter"
-            points: 12
-            loadout: 20
+            points: 11
+            loadout: 15
             slots: [
                 "Talent"
                 "Sensor"
@@ -9255,7 +9342,7 @@ exportObj.basicCardData = ->
             skill: 3
             ship: "HMP Droid Gunship"
             points: 10
-            loadout: 11
+            loadout: 12
             keyword: ["Droid"]
             slots: [
                 "Missile"
@@ -9330,7 +9417,7 @@ exportObj.basicCardData = ->
             max_per_squad: 2
             ship: "HMP Droid Gunship"
             points: 10
-            loadout: 9
+            loadout: 11
             keyword: ["Droid"]
             slots: [
                 "Missile"
@@ -9372,7 +9459,7 @@ exportObj.basicCardData = ->
             recurring: 1
             ship: "LAAT/i Gunship"
             points: 10
-            loadout: 5
+            loadout: 6
             keyword: ["Clone"]
             slots: [
                 "Torpedo"
@@ -9394,8 +9481,8 @@ exportObj.basicCardData = ->
             charge: 2
             recurring: 1
             ship: "LAAT/i Gunship"
-            points: 12
-            loadout: 13
+            points: 13
+            loadout: 16
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -9439,8 +9526,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             skill: 1
             ship: "TIE/rb Heavy"
-            points: 9
-            loadout: 8
+            points: 8
+            loadout: 4
             slots: [
                 "Cannon"
                 "Cannon"
@@ -9455,7 +9542,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             skill: 3
             ship: "TIE/rb Heavy"
-            points: 10
+            points: 9
             loadout: 11
             slots: [
                 "Talent"
@@ -9474,7 +9561,7 @@ exportObj.basicCardData = ->
             unique: true
             ship: "TIE/rb Heavy"
             points: 10
-            loadout: 13
+            loadout: 16
             slots: [
                 "Cannon"
                 "Cannon"
@@ -9491,7 +9578,7 @@ exportObj.basicCardData = ->
             unique: true
             ship: "TIE/rb Heavy"
             points: 10
-            loadout: 15
+            loadout: 18
             slots: [
                 "Talent"
                 "Cannon"
@@ -9509,7 +9596,7 @@ exportObj.basicCardData = ->
             skill: 3
             ship: "Droid Tri-fighter"
             points: 9
-            loadout: 6
+            loadout: 7
             slots: [
                 "Talent"
                 "Sensor"
@@ -9658,8 +9745,8 @@ exportObj.basicCardData = ->
             skill: 5
             charge: 4
             ship: "Firespray-class Patrol Craft"
-            points: 18
-            loadout: 12
+            points: 19
+            loadout: 14
             keyword: ["Bounty Hunter"]
             slots: [
                 "Talent"
@@ -9701,7 +9788,7 @@ exportObj.basicCardData = ->
             skill: 2
             ship: "Nimbus-class V-wing"
             points: 7
-            loadout: 3
+            loadout: 5
             slots: [
                 "Astromech"
                 "Modification"
@@ -9715,7 +9802,7 @@ exportObj.basicCardData = ->
             skill: 3
             ship: "Nimbus-class V-wing"
             points: 9
-            loadout: 10
+            loadout: 17
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -9746,8 +9833,8 @@ exportObj.basicCardData = ->
             skill: 4
             unique: true
             ship: "Nimbus-class V-wing"
-            points: 10
-            loadout: 17
+            points: 9
+            loadout: 11
             charge: 1
             recurring: 1
             keyword: ["Clone"]
@@ -9766,7 +9853,7 @@ exportObj.basicCardData = ->
             unique: true
             ship: "Nimbus-class V-wing"
             points: 8
-            loadout: 7
+            loadout: 8
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -9783,7 +9870,7 @@ exportObj.basicCardData = ->
             unique: true
             ship: "Nimbus-class V-wing"
             points: 9
-            loadout: 11
+            loadout: 13
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -9799,7 +9886,7 @@ exportObj.basicCardData = ->
             skill: 4
             ship: "Eta-2 Actis"
             points: 10
-            loadout: 9
+            loadout: 11
             force: 2
             keyword: ["Jedi", "Light Side"]
             slots: [
@@ -9818,7 +9905,7 @@ exportObj.basicCardData = ->
             unique: true
             ship: "Eta-2 Actis"
             points: 10
-            loadout: 11
+            loadout: 7
             force: 3
             keyword: ["Jedi", "Light Side"]
             slots: [
@@ -9838,7 +9925,7 @@ exportObj.basicCardData = ->
             unique: true
             ship: "Eta-2 Actis"
             points: 11
-            loadout: 11
+            loadout: 14
             force: 2
             keyword: ["Jedi", "Light Side"]
             slots: [
@@ -9858,7 +9945,7 @@ exportObj.basicCardData = ->
             unique: true
             ship: "Eta-2 Actis"
             points: 11
-            loadout: 14
+            loadout: 10
             force: 2
             keyword: ["Jedi", "Light Side"]
             slots: [
@@ -9878,8 +9965,8 @@ exportObj.basicCardData = ->
             unique: true
             ship: "Eta-2 Actis"
             force: 3
-            points: 11
-            loadout: 10
+            points: 12
+            loadout: 13
             keyword: ["Jedi", "Light Side"]
             slots: [
                 "Force"
@@ -9899,7 +9986,7 @@ exportObj.basicCardData = ->
             force: 3
             ship: "Eta-2 Actis"
             points: 12
-            loadout: 13
+            loadout: 8
             keyword: ["Jedi", "Light Side", "Dark Side"]
             slots: [
                 "Force"
@@ -9960,10 +10047,9 @@ exportObj.basicCardData = ->
             skill: 1
             ship: "RZ-2 A-wing"
             points: 8
-            loadout: 5
+            loadout: 7
             slots: [
                 "Talent"
-                "Missile"
                 "Tech"
                 "Modification"
             ]
@@ -9975,8 +10061,8 @@ exportObj.basicCardData = ->
             unique: true
             skill: 3
             ship: "RZ-2 A-wing"
-            points: 9
-            loadout: 8
+            points: 8
+            loadout: 7
             slots: [
                 "Talent"
                 "Missile"
@@ -9992,10 +10078,9 @@ exportObj.basicCardData = ->
             skill: 4
             ship: "RZ-2 A-wing"
             points: 8
-            loadout: 4
+            loadout: 7
             slots: [
                 "Talent"
-                "Missile"
                 "Tech"
                 "Modification"
             ]
@@ -10157,7 +10242,7 @@ exportObj.basicCardData = ->
             ship: "TIE/in Interceptor"
             skill: 6
             points: 11
-            loadout: 9
+            loadout: 12
             slots: [
                 "Talent"
                 "Modification"
@@ -10224,8 +10309,8 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "BTL-A4 Y-wing"
             skill: 4
-            points: 10
-            loadout: 14
+            points: 9
+            loadout: 13
             slots: [
                 "Talent"
                 "Turret"
@@ -10261,7 +10346,7 @@ exportObj.basicCardData = ->
             ship: "RZ-1 A-wing"
             skill: 3
             points: 9
-            loadout: 12
+            loadout: 13
             slots: [
                 "Talent"
                 "Missile"
@@ -10331,8 +10416,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE/in Interceptor"
             skill: 4
-            points: 10
-            loadout: 4
+            points: 11
+            loadout: 9
             slots: [
                 "Talent"
                 "Modification"
@@ -10435,13 +10520,14 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "BTL-A4 Y-wing"
             skill: 2
-            points: 8
-            loadout: 8
+            points: 9
+            loadout: 11
             slots: [
                 "Turret"
                 "Torpedo"
                 "Astromech"
                 "Device"
+                "Tech"
                 "Modification"
             ]
         }
@@ -10452,7 +10538,7 @@ exportObj.basicCardData = ->
             ship: "BTL-A4 Y-wing"
             skill: 3
             points: 10
-            loadout: 16
+            loadout: 22
             slots: [
                 "Turret"
                 "Torpedo"
@@ -10781,7 +10867,7 @@ exportObj.basicCardData = ->
             ship: "TIE/wi Whisper Modified Interceptor"
             skill: 4
             points: 11
-            loadout: 11
+            loadout: 13
             slots: [
                 "Talent"
                 "Missile"
@@ -10800,7 +10886,7 @@ exportObj.basicCardData = ->
             ship: "TIE/wi Whisper Modified Interceptor"
             skill: 3
             points: 11
-            loadout: 13
+            loadout: 16
             slots: [
                 "Talent"
                 "Missile"
@@ -10968,7 +11054,7 @@ exportObj.basicCardData = ->
             ship: "Fang Fighter"
             skill: 4
             points: 12
-            loadout: 13
+            loadout: 11
             keyword: ["Mandalorian"]
             slots: [
                 "Talent"
@@ -11020,8 +11106,8 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "Fang Fighter"
             skill: 3
-            points: 10
-            loadout: 8
+            points: 11
+            loadout: 9
             max_per_squad: 2
             keyword: ["Mandalorian"]
             slots: [
@@ -11090,8 +11176,8 @@ exportObj.basicCardData = ->
             faction: "Separatist Alliance"
             ship: "Gauntlet Fighter"
             skill: 3
-            points: 16
-            loadout: 16
+            points: 17
+            loadout: 17
             charge: 2
             recurring: 1
             unique: true
@@ -11113,7 +11199,7 @@ exportObj.basicCardData = ->
             faction: "Separatist Alliance"
             ship: "Gauntlet Fighter"
             skill: 2
-            points: 15
+            points: 16
             loadout: 18
             unique: true
             keyword: ["Mandalorian"]
@@ -11135,7 +11221,7 @@ exportObj.basicCardData = ->
             ship: "Gauntlet Fighter"
             skill: 4
             points: 16
-            loadout: 20
+            loadout: 17
             charge: 1
             recurring: 1
             unique: true
@@ -11160,7 +11246,7 @@ exportObj.basicCardData = ->
             ship: "Gauntlet Fighter"
             skill: 4
             points: 16
-            loadout: 22
+            loadout: 18
             unique: true
             keyword: ["Mandalorian"]
             slots: [
@@ -11181,7 +11267,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "Gauntlet Fighter"
             skill: 2
-            points: 15
+            points: 16
             loadout: 18
             unique: true
             keyword: ["Mandalorian"]
@@ -11201,7 +11287,7 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Gauntlet Fighter"
             skill: 5
-            points: 18
+            points: 19
             loadout: 18
             unique: true
             force: 3
@@ -11225,7 +11311,7 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Gauntlet Fighter"
             skill: 1
-            points: 15
+            points: 16
             loadout: 18
             keyword: ["Mandalorian"]
             slots: [
@@ -11266,7 +11352,7 @@ exportObj.basicCardData = ->
             ship: "Gauntlet Fighter"
             skill: 3
             points: 16
-            loadout: 20
+            loadout: 18
             unique: true
             keyword: ["Mandalorian"]
             slots: [
@@ -11286,7 +11372,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "Gauntlet Fighter"
             skill: 2
-            points: 15
+            points: 16
             loadout: 18
             keyword: ["Mandalorian"]
             slots: [
@@ -11306,7 +11392,7 @@ exportObj.basicCardData = ->
             ship: "Gauntlet Fighter"
             skill: 3
             points: 17
-            loadout: 20
+            loadout: 18
             charge: 2
             recurring: 1
             unique: true
@@ -11328,7 +11414,7 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "Gauntlet Fighter"
             skill: 2
-            points: 15
+            points: 16
             loadout: 18
             unique: true
             keyword: ["Mandalorian"]
@@ -11396,7 +11482,7 @@ exportObj.basicCardData = ->
             ship: "ST-70 Assault Ship"
             skill: 5
             points: 15
-            loadout: 10
+            loadout: 11
             unique: true
             keyword: ["Droid"]
             slots: [
@@ -11473,7 +11559,7 @@ exportObj.basicCardData = ->
             skill: 5
             force: 2
             points: 14
-            loadout: 8
+            loadout: 10
             keyword: ["Jedi","Light Side"]
             slots: [
                 "Force"
@@ -11490,8 +11576,8 @@ exportObj.basicCardData = ->
             ship: "Delta-7b Aethersprite"
             skill: 4
             force: 2
-            points: 13
-            loadout: 8
+            points: 12
+            loadout: 6
             keyword: ["Jedi","Light Side"]
             slots: [
                 "Force"
@@ -11509,7 +11595,7 @@ exportObj.basicCardData = ->
             skill: 4
             force: 3
             points: 13
-            loadout: 9
+            loadout: 8
             keyword: ["Jedi","Light Side"]
             slots: [
                 "Force"
@@ -11596,7 +11682,7 @@ exportObj.basicCardData = ->
             skill: 3
             force: 1
             points: 11
-            loadout: 4
+            loadout: 6
             keyword: ["Jedi","Light Side"]
             slots: [
                 "Force"
@@ -11632,7 +11718,7 @@ exportObj.basicCardData = ->
             charge: 2
             recurring: 1
             points: 12
-            loadout: 20
+            loadout: 16
             keyword: ["Bounty Hunter"]
             slots: [
                 "Talent"
@@ -11672,7 +11758,7 @@ exportObj.basicCardData = ->
             ship: "Rogue-class Starfighter"
             skill: 1
             points: 10
-            loadout: 12
+            loadout: 14
             keyword: ["Bounty Hunter"]
             slots: [
                 "Cannon"
@@ -11772,7 +11858,6 @@ exportObj.basicCardData = ->
             chassis: "Networked Calculations"
             keyword: ["Droid"]
             slots: [
-                "Talent"
                 "Cannon"
                 "Cannon"
                 "Modification"
@@ -11860,8 +11945,8 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "Clone Z-95 Headhunter"
             skill: 4
-            points: 8
-            loadout: 12
+            points: 9
+            loadout: 21
             keyword: ["Clone"]
             slots: [
                 "Talent"
@@ -11960,13 +12045,12 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "Clone Z-95 Headhunter"
             skill: 3
-            points: 8
-            loadout: 11
+            points: 7
+            loadout: 9
             keyword: ["Clone"]
             slots: [
                 "Talent"
                 "Sensor"
-                "Modification"
                 "VersatileShip"
             ]
         }
@@ -12008,7 +12092,7 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "T-65 X-wing"
             skill: 5
-            points: 15
+            points: 16
             force: 2
             chassis: "Hope"
             upgrades: [
@@ -12026,7 +12110,7 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "T-65 X-wing"
             skill: 4
-            points: 12
+            points: 11
             chassis: "Hope"
             upgrades: [
                 "Adv. Proton Torpedoes"
@@ -12059,7 +12143,7 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "T-65 X-wing"
             skill: 5
-            points: 13
+            points: 15
             chassis: "Hope"
             upgrades: [
                 "Attack Speed (BoY)"
@@ -12158,7 +12242,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE Advanced x1"
             skill: 6
-            points: 17
+            points: 18
             force: 3
             keyword: ["Dark Side", "Sith"]
             ship_override:
@@ -12228,7 +12312,7 @@ exportObj.basicCardData = ->
             skill: 1
             charge: 1
             recurring: 1
-            points: 7
+            points: 8
             ship_override:
                 hull: 4
                 actions: [
@@ -12471,7 +12555,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "Nimbus-class V-wing"
             skill: 4
-            points: 9
+            points: 10
             charge: 1
             recurring: 1
             chassis: "Born for This"
@@ -12722,8 +12806,8 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "RZ-1 A-wing"
             skill: 5
-            points: 11
-            loadout: 15
+            points: 10
+            loadout: 12
             slots: [
                 "Talent"
                 "Talent"
@@ -12775,7 +12859,7 @@ exportObj.basicCardData = ->
             ship: "TIE/rb Heavy"
             skill: 5
             points: 12
-            loadout: 13
+            loadout: 18
             slots: [
                 "Talent"
                 "Cannon"
@@ -12811,7 +12895,7 @@ exportObj.basicCardData = ->
             skill: 4
             force: 2
             points: 12
-            loadout: 12
+            loadout: 15
             keyword: ["Dark Side"]
             slots: [
                 "Force"
@@ -12828,7 +12912,7 @@ exportObj.basicCardData = ->
             ship: "TIE/ln Fighter"
             skill: 3
             points: 8
-            loadout: 9
+            loadout: 14
             slots: [
                 "Talent"
                 "Modification"
@@ -12842,7 +12926,7 @@ exportObj.basicCardData = ->
             ship: "TIE/ln Fighter"
             skill: 3
             points: 7
-            loadout: 8
+            loadout: 11
             slots: [
                 "Talent"
                 "Modification"
@@ -12858,7 +12942,7 @@ exportObj.basicCardData = ->
             charge: 2
             recurring: 1
             points: 20
-            loadout: 24
+            loadout: 25
             slots: [
                 "Talent"
                 "Talent"
@@ -12905,7 +12989,7 @@ exportObj.basicCardData = ->
             ship: "T-70 X-wing"
             skill: 4
             points: 13
-            loadout: 17
+            loadout: 19
             slots: [
                 "Talent"
                 "Missile"
@@ -12960,7 +13044,7 @@ exportObj.basicCardData = ->
             ship: "Firespray-class Patrol Craft"
             skill: 1
             points: 16
-            loadout: 12
+            loadout: 10
             slots: [
                 "Cannon"
                 "Missile"
@@ -12995,8 +13079,8 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Rogue-class Starfighter"
             skill: 5
-            points: 11
-            loadout: 13
+            points: 13
+            loadout: 17
             keyword: ["Bounty Hunter"]
             slots: [
                 "Talent"
@@ -13006,6 +13090,7 @@ exportObj.basicCardData = ->
                 "Illicit"
                 "Modification"
                 "Modification"
+                "Title"
             ]
         }
         {
@@ -13082,7 +13167,7 @@ exportObj.basicCardData = ->
             skill: 4
             force: 1
             points: 17
-            loadout: 10
+            loadout: 9
             keyword: ["Dark Side","Bounty Hunter"]
             slots: [
                 "Force"
@@ -13206,7 +13291,7 @@ exportObj.basicCardData = ->
             charge: 2
             recurring: 1
             points: 12
-            loadout: 12
+            loadout: 13
             keyword: ["Clone"]
             slots: [
                 "Torpedo"
@@ -13250,7 +13335,7 @@ exportObj.basicCardData = ->
             charge: 2
             recurring: 1
             points: 7
-            loadout: 7
+            loadout: 9
             keyword: ["Clone"]
             slots: [
                 "Missile"
@@ -13284,7 +13369,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 5
             points: 9
-            loadout: 10
+            loadout: 13
             slots: [
                 "Talent"
                 "Sensor"
@@ -13322,7 +13407,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 4
             points: 9
-            loadout: 9
+            loadout: 11
             slots: [
                 "Talent"
                 "Sensor"
@@ -13337,8 +13422,8 @@ exportObj.basicCardData = ->
             faction: "First Order"
             ship: "TIE/fo Fighter"
             skill: 3
-            points: 8
-            loadout: 9
+            points: 7
+            loadout: 6
             slots: [
                 "Talent"
                 "Sensor"
@@ -13381,7 +13466,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Empire"
             ship: "TIE Advanced x1"
             skill: 6
-            points: 17
+            points: 18
             force: 3
             keyword: ["Dark Side", "Sith"]
             ship_override:
@@ -13544,7 +13629,7 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "T-65 X-wing"
             skill: 4
-            points: 13
+            points: 12
             upgrades: [
                 "Predator"
                 "Proton Torpedoes"
@@ -13947,7 +14032,7 @@ exportObj.basicCardData = ->
             faction: "Rebel Alliance"
             ship: "T-65 X-wing"
             skill: 4
-            points: 10
+            points: 11
             chassis: "Locked S-Foils"
             ship_override:
                 actions: [
@@ -14725,7 +14810,7 @@ exportObj.basicCardData = ->
             faction: "First Order"
             ship: "TIE/vn Silencer"
             skill: 5
-            points: 17
+            points: 18
             force: 3
             upgrades: [
                 "Determination (EoD)"
@@ -14773,7 +14858,7 @@ exportObj.basicCardData = ->
             faction: "First Order"
             ship: "TIE/fo Fighter"
             skill: 6
-            points: 9
+            points: 10
             chassis: "Merciless"
             upgrades: [
                 "Determination (EoD)"
@@ -14853,7 +14938,7 @@ exportObj.basicCardData = ->
             faction: "First Order"
             ship: "TIE/sf Fighter"
             skill: 3
-            points: 10
+            points: 11
             charge: 2
             chassis: "Heavy Weapon Turret (EoD)"
             ship_override:
@@ -15048,7 +15133,7 @@ exportObj.basicCardData = ->
             faction: "Resistance"
             ship: "RZ-2 A-wing"
             skill: 5
-            points: 11
+            points: 10
             charge: 1
             recurring: 1
             ship_override:
@@ -15075,7 +15160,7 @@ exportObj.basicCardData = ->
             faction: "Resistance"
             ship: "RZ-2 A-wing"
             skill: 5
-            points: 11
+            points: 10
             charge: 1
             recurring: 1
             upgrades: [
@@ -15208,7 +15293,7 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Customized YT-1300 Light Freighter"
             skill: 6
-            points: 15
+            points: 16
             charge: 1
             chassis: "Coaxium Injectors"
             ship_override:
@@ -15314,7 +15399,7 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Fang Fighter"
             skill: 6
-            points: 17
+            points: 18
             ship_override:
                 hull: 5
             upgrades: [
@@ -15424,8 +15509,8 @@ exportObj.basicCardData = ->
             faction: "Resistance"
             ship: "BTA-NR2-W Y-wing"
             skill: 4
-            points: 11
-            loadout: 17
+            points: 10
+            loadout: 12
             slots: [
                 "Tech"
                 "Turret"
@@ -15446,7 +15531,7 @@ exportObj.basicCardData = ->
             ship: "BTA-NR2-W Y-wing"
             skill: 3
             points: 11
-            loadout: 15
+            loadout: 18
             slots: [
                 "Talent"
                 "Tech"
@@ -15468,7 +15553,7 @@ exportObj.basicCardData = ->
             ship: "BTA-NR2-W Y-wing"
             skill: 3
             points: 10
-            loadout: 10
+            loadout: 13
             slots: [
                 "Tech"
                 "Missile"
@@ -15510,7 +15595,7 @@ exportObj.basicCardData = ->
             ship: "BTA-NR2-W Y-wing"
             skill: 1
             points: 11
-            loadout: 18
+            loadout: 20
             slots: [
                 "Tech"
                 "Missile"
@@ -15619,8 +15704,8 @@ exportObj.basicCardData = ->
             ship: "TIE/in Interceptor"
             skill: 5
             force: 1
-            points: 13
-            loadout: 16
+            points: 11
+            loadout: 5
             keyword: ["Dark Side"]
             slots: [
                 "Force"
@@ -15676,7 +15761,7 @@ exportObj.basicCardData = ->
             ship: "TIE/fo Fighter"
             skill: 4
             points: 9
-            loadout: 8
+            loadout: 10
             slots: [
                 "Talent"
                 "Sensor"
@@ -15695,8 +15780,8 @@ exportObj.basicCardData = ->
             ship: "Eta-2 Actis"
             skill: 4
             force: 2
-            points: 11
-            loadout: 14
+            points: 10
+            loadout: 10
             keyword: ["Jedi","Light Side","Dark Side"]
             slots: [
                 "Force"
@@ -15716,7 +15801,7 @@ exportObj.basicCardData = ->
             faction: "Galactic Republic"
             ship: "Gauntlet Fighter"
             skill: 3
-            points: 16
+            points: 17
             loadout: 17
             keyword: ["Mandalorian"]
             slots: [
@@ -15753,6 +15838,476 @@ exportObj.basicCardData = ->
                 "Configuration"
             ]
         }
+        {
+            name: "Hodo"
+            id: 740
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Rebel Alliance"
+            ship: "BTL-S8 K-wing"
+            skill: 3
+            points: 11
+            loadout: 13
+            slots: [
+                "Torpedo"
+                "Missile"
+                "Missile"
+                "Gunner"
+                "Crew"
+                "Device"
+                "Device"
+                "Modification"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: "Jojo"
+            id: 741
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Rebel Alliance"
+            ship: "BTL-S8 K-wing"
+            skill: 2
+            points: 11
+            loadout: 14
+            slots: [
+                "Torpedo"
+                "Missile"
+                "Gunner"
+                "Crew"
+                "Device"
+                "Device"
+                "Modification"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: "Han Solo (Empire)"
+            id: 742
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Galactic Empire"
+            ship: "TIE/rb Heavy"
+            skill: 4
+            charge: 1
+            recurring: 1
+            points: 12
+            loadout: 26
+            slots: [
+                "Talent"
+                "Talent"
+                "Cannon"
+                "Cannon"
+                "Gunner"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: "Omega"
+            id: 743
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Scum and Villainy"
+            ship: "Omicron-class Attack Shuttle"
+            skill: 1
+            charge: 2
+            recurring: 1
+            points: 14
+            loadout: 14
+            chassis: "Powered Up"
+            keyword: ["Bad Batch"]
+            slots: [
+                "Crew"
+                "Crew"
+                "Gunner"
+                "Modification"
+                "Title"
+            ]
+        }
+        {
+            name: "Bo Keevil"
+            id: 744
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Resistance"
+            ship: "Resistance Racer"
+            skill: 4
+            charge: 2
+            recurring: 1
+            points: 8
+            loadout: 6
+            chassis: "Stunt Flyer"
+            slots: [
+                "Talent"
+                "Missile"
+                "Astromech"
+                "Tech"
+                "Modification"
+                "Modification"
+            ]
+        }
+        {
+            name: "Freya Fenris"
+            id: 745
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Resistance"
+            ship: "Resistance Racer"
+            skill: 4
+            charge: 2
+            points: 9
+            loadout: 10
+            chassis: "Vectored Thrusters"
+            slots: [
+                "Talent"
+                "Missile"
+                "Astromech"
+                "Tech"
+                "Modification"
+                "Modification"
+            ]
+        }
+        {
+            name: "Griff Halloran"
+            id: 746
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Resistance"
+            ship: "Resistance Racer"
+            skill: 4
+            points: 11
+            loadout: 10
+            chassis: "Modified Ailerons"
+            slots: [
+                "Talent"
+                "Missile"
+                "Astromech"
+                "Tech"
+                "Modification"
+                "Modification"
+            ]
+        }
+        {
+            name: "Hype Fazon"
+            id: 747
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Resistance"
+            ship: "Resistance Racer"
+            skill: 6
+            charge: 1
+            recurring: 1
+            points: 12
+            loadout: 24
+            chassis: "Made for Applause"
+            slots: [
+                "Talent"
+                "Talent"
+                "Missile"
+                "Astromech"
+                "Tech"
+                "Modification"
+                "Modification"
+            ]
+        }
+        {
+            name: "Torra Doza"
+            id: 748
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Resistance"
+            ship: "Resistance Racer"
+            skill: 5
+            points: 10
+            loadout: 8
+            chassis: "Made for Speed"
+            slots: [
+                "Talent"
+                "Missile"
+                "Astromech"
+                "Tech"
+                "Modification"
+                "Modification"
+            ]
+        }
+        {
+            name: '"Disruptor"'
+            id: 749
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "First Order"
+            ship: "First Order TIE/rb Heavy"
+            skill: 4
+            charge: 3
+            recurring: 1
+            points: 11
+            loadout: 21
+            chassis: "Automated Cannons"
+            slots: [
+                "Talent"
+                "Cannon"
+                "Cannon"
+                "Gunner"
+                "Tech"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: "Iota Squadron Pilot"
+            id: 750
+            xwsaddon: "specialoperatives"
+            faction: "First Order"
+            ship: "First Order TIE/rb Heavy"
+            skill: 1
+            points: 9
+            loadout: 10
+            chassis: "Automated Cannons"
+            slots: [
+                "Cannon"
+                "Cannon"
+                "Gunner"
+                "Tech"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: '"Pulse"'
+            id: 751
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "First Order"
+            ship: "First Order TIE/rb Heavy"
+            skill: 3
+            points: 10
+            loadout: 11
+            chassis: "Automated Cannons"
+            slots: [
+                "Cannon"
+                "Cannon"
+                "Gunner"
+                "Tech"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: '"Screech"'
+            id: 752
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "First Order"
+            ship: "First Order TIE/rb Heavy"
+            skill: 1
+            points: 10
+            loadout: 18
+            chassis: "Automated Cannons"
+            slots: [
+                "Cannon"
+                "Cannon"
+                "Gunner"
+                "Tech"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: '"Thunderclap"'
+            id: 753
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "First Order"
+            ship: "First Order TIE/rb Heavy"
+            skill: 2
+            points: 11
+            loadout: 18
+            chassis: "Automated Cannons"
+            slots: [
+                "Cannon"
+                "Cannon"
+                "Gunner"
+                "Tech"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: '"Tormentor" '
+            id: 754
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "First Order"
+            ship: "First Order TIE/rb Heavy"
+            skill: 5
+            points: 13
+            loadout: 22
+            chassis: "Automated Cannons"
+            slots: [
+                "Talent"
+                "Cannon"
+                "Cannon"
+                "Gunner"
+                "Tech"
+                "Modification"
+                "Configuration"
+            ]
+        }
+        {
+            name: "Hunter"
+            id: 755
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Galactic Republic"
+            ship: "Omicron-class Attack Shuttle"
+            skill: 3
+            charge: 3
+            recurring: 1
+            points: 14
+            loadout: 16
+            chassis: "Powered Up"
+            keyword: ["Bad Batch"]
+            slots: [
+                "Crew"
+                "Crew"
+                "Gunner"
+                "Modification"
+                "Title"
+            ]
+        }
+        {
+            name: "Tech"
+            id: 756
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Galactic Republic"
+            ship: "Omicron-class Attack Shuttle"
+            skill: 4
+            charge: 2
+            recurring: 1
+            points: 15
+            loadout: 16
+            chassis: "Powered Up"
+            keyword: ["Bad Batch"]
+            slots: [
+                "Crew"
+                "Crew"
+                "Gunner"
+                "Modification"
+                "Title"
+            ]
+        }
+        {
+            name: "Wrecker"
+            id: 757
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Galactic Republic"
+            ship: "Omicron-class Attack Shuttle"
+            skill: 2
+            points: 13
+            loadout: 13
+            chassis: "Powered Up"
+            keyword: ["Bad Batch"]
+            slots: [
+                "Crew"
+                "Crew"
+                "Gunner"
+                "Modification"
+                "Title"
+            ]
+        }
+        {
+            name: "General Grievous"
+            id: 758
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Separatist Alliance"
+            ship: "Sheathipede I-class Shuttle"
+            skill: 4
+            points: 10
+            loadout: 15
+            slots: [
+                "Talent"
+                "Crew"
+                "Tactical Relay"
+                "Modification"
+            ]
+        }
+        {
+            name: "Kalani"
+            id: 759
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Separatist Alliance"
+            ship: "Sheathipede I-class Shuttle"
+            skill: 1
+            charge: 2
+            points: 8
+            loadout: 9
+            chassis: "Network Crash"
+            keyword: ["Droid"]
+            applies_condition: '''DRK-1 Probe Droid'''.canonicalize()
+            slots: [
+                "Crew"
+                "Crew"
+                "Modification"
+            ]
+        }
+        {
+            name: "Nute Gunray"
+            id: 760
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Separatist Alliance"
+            ship: "Sheathipede I-class Shuttle"
+            skill: 3
+            points: 8
+            loadout: 7
+            slots: [
+                "Talent"
+                "Crew"
+                "Tactical Relay"
+                "Modification"
+                "Title"
+            ]
+        }
+        {
+            name: "Nuvo Vindi"
+            id: 761
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Separatist Alliance"
+            ship: "Sheathipede I-class Shuttle"
+            skill: 3
+            points: 7
+            loadout: 4
+            slots: [
+                "Crew"
+                "Illicit"
+                "Modification"
+            ]
+        }
+        {
+            name: "Rune Haako"
+            id: 762
+            xwsaddon: "specialoperatives"
+            unique: true
+            faction: "Separatist Alliance"
+            ship: "Sheathipede I-class Shuttle"
+            skill: 1
+            points: 9
+            loadout: 9
+            slots: [
+                "Crew"
+                "Tactical Relay"
+                "Modification"
+                "Title"
+            ]
+        }
     ]
 
     upgradesById: [
@@ -15777,7 +16332,7 @@ exportObj.basicCardData = ->
             name: "R2 Astromech"
             id: 2
             slot: "Astromech"
-            points: 7
+            points: 9
             charge: 2
         }
         {
@@ -15817,7 +16372,7 @@ exportObj.basicCardData = ->
             name: "R5 Astromech"
             id: 6
             slot: "Astromech"
-            points: 6
+            points: 8
             charge: 2
         }
         {
@@ -16407,7 +16962,7 @@ exportObj.basicCardData = ->
             name: "Seismic Charges"
             id: 71
             slot: "Device"
-            points: 3
+            points: 4
             charge: 2
             applies_condition: 'Seismic Charge'.canonicalize()
         }
@@ -16622,7 +17177,7 @@ exportObj.basicCardData = ->
             name: "Barrage Rockets"
             id: 97
             slot: "Missile"
-            points: 8
+            points: 10
             attack: 3
             range: """2-3"""
             rangebonus: true
@@ -16686,7 +17241,7 @@ exportObj.basicCardData = ->
             name: "Ablative Plating"
             id: 103
             slot: "Modification"
-            points: 2
+            points: 3
             charge: 2
             restrictions: [
                 ["Base", "Medium", "Large"]
@@ -16953,7 +17508,7 @@ exportObj.basicCardData = ->
             name: "Proton Torpedoes"
             id: 136
             slot: "Torpedo"
-            points: 14
+            points: 15
             attack: 4
             range: """2-3"""
             rangebonus: true
@@ -17051,8 +17606,10 @@ exportObj.basicCardData = ->
             slot: "Title"
             points: 0
             unique: true
-            faction: "Scum and Villainy"
             ship: "Firespray-class Patrol Craft"
+            restrictions: [
+                ["IsPilot", ["Emon Azzameen"]]
+            ]
             confersAddons: [
                 {
                     type: exportObj.Upgrade
@@ -17133,9 +17690,11 @@ exportObj.basicCardData = ->
             name: "Marauder"
             id: 153
             slot: "Title"
-            points: 2
+            points: 0
             unique: true
-            faction: "Scum and Villainy"
+            restrictions: [
+                ["IsPilot", ["Kath Scarlet"]]
+            ]
             ship: "Firespray-class Patrol Craft"
             confersAddons: [
                 {
@@ -17232,8 +17791,10 @@ exportObj.basicCardData = ->
             slot: "Title"
             points: 10
             unique: true
-            faction: "Scum and Villainy"
             ship: "Firespray-class Patrol Craft"
+            restrictions: [
+                ["IsPilot", ["Boba Fett", "Jango Fett"]]
+            ]
             confersAddons: [
                 {
                     type: exportObj.Upgrade
@@ -17387,7 +17948,7 @@ exportObj.basicCardData = ->
             name: "Kylo Ren"
             id: 179
             slot: "Crew"
-            points: 7
+            points: 9
             force: 1
             faction: "First Order"
             unique: true
@@ -17972,7 +18533,7 @@ exportObj.basicCardData = ->
             unique: true
             slot: "Astromech"
             faction: "Galactic Republic"
-            points: 7
+            points: 9
         }
         {
             name: "Amilyn Holdo"
@@ -18113,7 +18674,7 @@ exportObj.basicCardData = ->
             name: "Snap Shot"
             id: 256
             slot: "Talent"
-            points: 7
+            points: 8
             attack: 2
             range: """2"""
             rangebonus: true
@@ -18994,7 +19555,6 @@ exportObj.basicCardData = ->
             id: 329
             slot: "Configuration"
             ship: "TIE/rb Heavy"
-            faction: "Galactic Empire"
             points: 0
             modifier_func: (stats) ->
                 stats.actions.push 'Calculate'
@@ -19072,7 +19632,7 @@ exportObj.basicCardData = ->
             id: 337
             slot: "Configuration"
             ship: "Nimbus-class V-wing"
-            points: 1
+            points: 3
             confersAddons: [
                 {
                     type: exportObj.Upgrade
@@ -19102,7 +19662,7 @@ exportObj.basicCardData = ->
         {
             name: "R2-D2 (Republic)"
             id: 340
-            points: 8
+            points: 10
             charge: 2
             unique: true
             xwsaddon: "republic"
@@ -19263,8 +19823,7 @@ exportObj.basicCardData = ->
             id: 356
             slot: "Configuration"
             ship: "TIE/rb Heavy"
-            faction: "Galactic Empire"
-            points: 0
+            points: 2
             modifier_func: (stats) ->
                 stats.actions.push 'Calculate'
                 stats.actions.push '*Rotate Arc'
@@ -19396,7 +19955,9 @@ exportObj.basicCardData = ->
             points: 0
             slot: "Title"
             unique: true
-            faction: ["Scum and Villainy", "Separatist Alliance"]
+            restrictions: [
+                ["IsPilot", ["Boba Fett", "Jango Fett", "Aurra Sing", "Zam Wesell", "Hondo Ohnaka"]]
+            ]
             ship: "Firespray-class Patrol Craft"
             confersAddons: [
                 {
@@ -19900,7 +20461,6 @@ exportObj.basicCardData = ->
             slot: "Configuration"
             points: 0
             ship: "TIE/wi Whisper Modified Interceptor"
-            standardized: true
             restrictions: [
                 ["Slot", "Tech"]
             ]
@@ -20070,7 +20630,7 @@ exportObj.basicCardData = ->
         {
             name: "Korkie Kryze"
             id: 430
-            points: 5
+            points: 7
             slot: "Crew"
             faction: "Galactic Republic"
             unique: true
@@ -20295,7 +20855,7 @@ exportObj.basicCardData = ->
         {
             name: "Clan Wren Commandos"
             id: 450
-            points: 8
+            points: 9
             slot: "Crew"
             unique: true
             charge: 2
@@ -20485,7 +21045,7 @@ exportObj.basicCardData = ->
         {
             name: "Mandalorian Super Commandos"
             id: 466
-            points: 8
+            points: 9
             slot: "Crew"
             unique: true
             charge: 2
@@ -20500,7 +21060,7 @@ exportObj.basicCardData = ->
         {
             name: "Imperial Super Commandos"
             id: 467
-            points: 8
+            points: 9
             slot: "Crew"
             unique: true
             charge: 2
@@ -20515,7 +21075,7 @@ exportObj.basicCardData = ->
         {
             name: "Nite Owl Commandos"
             id: 468
-            points: 8
+            points: 9
             slot: "Crew"
             unique: true
             charge: 2
@@ -20530,7 +21090,7 @@ exportObj.basicCardData = ->
         {
             name: "Death Watch Commandos"
             id: 469
-            points: 8
+            points: 9
             slot: "Crew"
             unique: true
             charge: 2
@@ -21415,7 +21975,6 @@ exportObj.basicCardData = ->
             standard: true
             unique: true
             slot: "Gunner"
-            charge: 2
         }
         {
             name: "Dedicated Gunners (EoD)"
@@ -21684,7 +22243,7 @@ exportObj.basicCardData = ->
             id: 624
             xwsaddon: "legendsandrelics"
             unique: true
-            points: 8
+            points: 10
             faction: ["Galactic Empire","First Order", "Separatist Alliance"]
             slot: "Crew"
             charge: 1
@@ -21739,7 +22298,7 @@ exportObj.basicCardData = ->
             name: "Unhinged Astromech"
             id: 629
             xwsaddon: "legendsandrelics"
-            points: 3
+            points: 4
             slot: "Astromech"
             modifier_func: (stats) ->
                 if stats.maneuvers[1]?
@@ -21781,7 +22340,7 @@ exportObj.basicCardData = ->
             name: "Retrofitted Autothrusters"
             id: 633
             xwsaddon: "legendsandrelics"
-            points: 6
+            points: 5
             slot: "Modification"
             charge: 2
             restrictions: [
@@ -21852,7 +22411,7 @@ exportObj.basicCardData = ->
             name: "Burst Laser Turret"
             id: 641
             xwsaddon: "legendsandrelics"
-            points: 5
+            points: 6
             attackt: 2
             range: """1-2"""
             slot: "Turret"
@@ -21860,6 +22419,221 @@ exportObj.basicCardData = ->
             recurring: 1
             modifier_func: (stats) ->
                 stats.actions.push 'Rotate Arc' if 'Rotate Arc' not in stats.actions
+        }
+        {
+            name: "Heavy Twin Laser Turret"
+            id: 642
+            unique: true
+            xwsaddon: "specialoperatives"
+            ship: "BTL-S8 K-wing"
+            points: 5
+            slot: "Modification"
+        }
+        {
+            name: "Power Diverted"
+            id: 643
+            xwsaddon: "specialoperatives"
+            ship: "BTL-S8 K-wing"
+            points: 0
+            slot: "Configuration"
+        }
+        {
+            name: "Defense-Assist MGK-300"
+            id: 644
+            xwsaddon: "specialoperatives"
+            ship: ["TIE/rb Heavy","First Order TIE/rb Heavy"]
+            points: 5
+            slot: "Configuration"
+            modifier_func: (stats) ->
+                stats.actions.push 'Calculate' if 'Calculate' not in stats.actions
+                stats.actions.push '*Reinforce'
+                stats.actions.push '> Calculate'
+        }
+        {
+            name: "Crosshair"
+            id: 645
+            unique: true
+            xwsaddon: "specialoperatives"
+            faction: ["Galactic Empire","Galactic Republic"]
+            points: 11
+            charge: 2
+            recurring: 1
+            slot: "Gunner"
+        }
+        {
+            name: "Echo"
+            id: 646
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 6
+            charge: 2
+            recurring: 1
+            slot: "Crew"
+            restrictions: [
+                ["FactionOrKeyword", "Bad Batch", "Galactic Republic"]
+            ]
+        }
+        {
+            name: "Gonky"
+            id: 647
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 8
+            charge: 2
+            recurring: 1
+            slot: "Crew"
+            restrictions: [
+                ["Keyword", "Bad Batch"]
+            ]
+        }
+        {
+            name: "Hunter"
+            id: 648
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 5
+            slot: "Crew"
+            restrictions: [
+                ["FactionOrKeyword", "Bad Batch", "Galactic Republic"]
+            ]
+        }
+        {
+            name: "Omega"
+            id: 649
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 5
+            charge: 2
+            slot: "Crew"
+            restrictions: [
+                ["Keyword", "Bad Batch"]
+            ]
+        }
+        {
+            name: "Tech"
+            id: 650
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 7
+            slot: "Crew"
+            restrictions: [
+                ["FactionOrKeyword", "Bad Batch", "Galactic Republic"]
+            ]
+        }
+        {
+            name: "The Marauder"
+            id: 651
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 0
+            slot: "Title"
+            ship: "Omicron-class Attack Shuttle"
+            modifier_func: (stats) ->
+                stats.actions.push '*Focus'
+                stats.actions.push 'R-> Reinforce'
+        }
+        {
+            name: "Wrecker"
+            id: 652
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 3
+            slot: "Gunner"
+            restrictions: [
+                ["FactionOrKeyword", "Bad Batch", "Galactic Republic"]
+            ]
+        }
+        {
+            name: "Admiral Trench"
+            id: 653
+            unique: true
+            xwsaddon: "specialoperatives"
+            faction: "Separatist Alliance"
+            points: 6
+            charge: 2
+            recurring: 1
+            slot: "Crew"
+            restrictions: [
+                ["Slot", "Crew"]
+            ]
+            also_occupies_upgrades: [ "Crew" ]
+        }
+        {
+            name: "Lapiz Cutter"
+            id: 654
+            unique: true
+            xwsaddon: "specialoperatives"
+            faction: "Separatist Alliance"
+            ship: "Sheathipede I-class Shuttle"
+            points: 0
+            slot: "Title"
+            modifier_func: (stats) ->
+                stats.actions.push 'Jam' if 'Jam' not in stats.actions
+            unequips_upgrades: [
+                'Tactical Relay'
+            ]
+            also_occupies_upgrades: [
+                'Tactical Relay'
+            ]
+            confersAddons: [
+                {
+                    type: exportObj.Upgrade
+                    slot: 'Crew'
+                }
+            ]
+        }
+        {
+            name: "Nute Gunray"
+            id: 655
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 3
+            slot: "Crew"
+            faction: "Separatist Alliance"
+        }
+        {
+            name: "Poggle the Lesser"
+            id: 656
+            unique: true
+            xwsaddon: "specialoperatives"
+            faction: "Separatist Alliance"
+            points: 4
+            slot: "Crew"
+            restrictions: [
+                ["Slot", "Crew"]
+            ]
+            also_occupies_upgrades: [ "Crew" ]
+        }
+        {
+            name: "Rune Haako"
+            id: 657
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 2
+            slot: "Crew"
+            faction: "Separatist Alliance"
+        }
+        {
+            name: "Wat Tambor"
+            id: 658
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 8
+            charge: 2
+            slot: "Crew"
+            faction: "Separatist Alliance"
+        }
+        {
+            name: "Sarnath"
+            id: 659
+            unique: true
+            xwsaddon: "specialoperatives"
+            points: 4
+            charge: 3
+            recurring: 1
+            slot: "Tactical Relay"
+            solitary: true
+            faction: "Separatist Alliance"
         }
     ]
 
@@ -22358,6 +23132,34 @@ exportObj.basicCardData = ->
         {
             name: "Adaptative Microthrusters"
             id: 72
+        }
+        {
+            name: "Powered Up"
+            id: 73
+        }
+        {
+            name: "Stunt Flyer"
+            id: 74
+        }
+        {
+            name: "Modified Ailerons"
+            id: 75
+        }
+        {
+            name: "Made for Applause"
+            id: 76
+        }
+        {
+            name: "Made for Speed"
+            id: 77
+        }
+        {
+            name: "Automated Cannons"
+            id: 78
+        }
+        {
+            name: "Network Crash"
+            id: 79
         }
 
     ]
@@ -22892,6 +23694,7 @@ exportObj.restrictedUpgrades = [
     {name: 'Proton Torpedoes', limit: 3}
     {name: 'Energy-Shell Charges', limit: 4}
     {name: 'Ensnare', limit: 2}
+    {name: 'Seeker Missiles', limit: 1}
 ]
 
 

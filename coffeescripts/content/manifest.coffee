@@ -12466,6 +12466,206 @@ exportObj.manifestByExpansion =
             type: 'upgrade'
             count: 8
         }
+        {
+            name: "Hodo"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Jojo"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Han Solo (Empire)"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Omega"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Bo Keevil"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Freya Fenris"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Griff Halloran"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Hype Fazon"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Torra Doza"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: '"Disruptor"'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Iota Squadron Pilot"
+            type: 'pilot'
+            count: 8
+        }
+        {
+            name: '"Pulse"'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: '"Screech"'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: '"Thunderclap"'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: '"Tormentor"'
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Hunter"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Tech"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Wrecker"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "General Grievous"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Kalani"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Nute Gunray"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Nuvo Vindi"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Rune Haako"
+            type: 'pilot'
+            count: 1
+        }
+        {
+            name: "Heavy Twin Laser Turret"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Power Diverted"
+            type: 'upgrade'
+            count: 8
+        }
+        {
+            name: "Defense-Assist MGK-300"
+            type: 'upgrade'
+            count: 8
+        }
+        {
+            name: "Crosshair"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Echo"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Gonky"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Hunter"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Omega"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Tech"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "The Marauder"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Wrecker"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Admiral Trench"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Lapiz Cutter"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Nute Gunray"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Poggle the Lesser"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Rune Haako"
+            type: 'upgrade'
+            count: 1
+        }
+        {
+            name: "Wat Tambor"
+            type: 'upgrade'
+            count: 1
+        }
     ]
 
 class exportObj.Collection

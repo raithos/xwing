@@ -36,6 +36,8 @@ exportObj.translations.English =
         "Agility": "Agility"
         "Non-Limited": "Non-Limited"
         " or Squad Including": " or Squad Including"
+        " or ": " or "
+        "Pilot is": "Pilot is"
         "Ship": "Ship"
         "Extra": "Extra"
 
@@ -1768,6 +1770,75 @@ exportObj.cardLoaders.English = () ->
         "DIS-L9B2":
            display_name: """DIS-L9B2"""
            text: """At the start of the Engagement Phase, if there is an enemy ship in your %BULLSEYEARC%, you must spend 1 %CHARGE%. During the Engagement Phase, if your %CHARGE% is active, treat your initiative value as 1."""
+        "Hodo":
+           display_name: """Hodo"""
+           text: """While you perform a %MISSILE% or %TORPEDO% attack, you must treat the %FRONTARC% requirement as %SINGLETURRETARC% for that attack."""
+        "Jojo":
+           display_name: """Jojo"""
+           text: """Before you would perform a %SLAM% action, if you have not dropped or launched a device this round, you may drop 1 bomb."""
+        "Han Solo (Empire)":
+           display_name: """Han Solo"""
+           text: """After you fully execute a maneuver or perform a %BARRELROLL% action, if you are at range 0-1 of an obstacle, you may spend 1 %CHARGE% to perform an action."""
+        "Omega":
+           display_name: """Omega"""
+           text: """After you reveal a speed 3 turn (%TURNLEFT% or %TURNRIGHT%) maneuver, you may spend 2 %CHARGE% and gain 1 deplete token to perform it as a white Tallon Roll (%TROLLLEFT% or %TROLLRIGHT%) in the same direction."""
+        "Bo Keevil":
+           display_name: """Bo Keevil"""
+           text: """After you fully execute a maneuver, if there is an enemy ship at range 1, you may remove a disarm token."""
+        "Freya Fenris":
+           display_name: """Freya Fenris"""
+           text: """At the start of the Engagement Phase, if you are stressed, you may spend 1 %CHARGE%. If you do, you may remove 1 stress token to perform a %BARRELROLL% action."""
+        "Griff Halloran":
+           display_name: """Griff Halloran"""
+           text: """While you defend or perform a primary attack, if the attack range is 0-1 and the enemy ship is in your %FRONTARC%, you may add an %EVADE% or %HIT% result."""
+        "Hype Fazon":
+           display_name: """Hype Fazon"""
+           text: """After you perform a %BOOST% or %BARRELROLL% action, you must spend 1 %CHARGE%, if able. During the Engagement Phase, if your %CHARGE% is active, treat your initiative value as 3."""
+        "Torra Doza":
+           display_name: """Torra Doza"""
+           text: """While you defend or perform a primary attack, if the speed of your revealed maneuver is 3-4, you may roll 1 additional die."""
+        '"Disruptor"':
+           display_name: """“Disruptor”"""
+           text: """During the System Phase, you may spend 3 %CHARGE%. While all your %CHARGE% are inactive, ships at range 0-1 of you cannot be coordinated or gain jam tokens, and ships may not acquire new locks on them."""
+        "Iota Squadron Pilot":
+           display_name: """Iota Squadron Pilot"""
+           text: """"""
+        '"Pulse"':
+           display_name: """“Pulse”"""
+           text: """Before you engage, you may spend 1 reinforce token. If you do, you may perform an action from your action bar."""
+        '"Screech"':
+           display_name: """“Screech”"""
+           text: """After an enemy ship overlaps you, you may gain 1 strain token. If you do, that ship gains 1 strain token."""
+        '"Thunderclap"':
+           display_name: """“Thunderclap”"""
+           text: """After you perform a %CANNON% attack, you may gain 1 ion token to perform a bonus primary attack against the same target."""
+        '"Tormentor" ':
+           display_name: """“Tormentor”"""
+           text: """While you peform a %CANNON% attack, you may treat the %BULLSEYEARC% requirement as %SINGLETURRETARC% for that attack. If you do, treat the range requirement as 2."""
+        "Hunter":
+           display_name: """Hunter"""
+           text: """After you fully execute a maneuver, you may spend 3 %CHARGE%. If you do, you may perform a %BOOST% action. While you have at least 1 inactive %CHARGE%, you may ignore range restrictions while acquiring locks."""
+        "Tech":
+           display_name: """Tech"""
+           text: """At the start of the End Phase, if you have no shields, you may spend 2 %CHARGE%. if you do, gain 1 strain token and recover 1 shield."""
+        "Wrecker":
+           display_name: """Wrecker"""
+           text: """While you defend or perform an attack, if the attack range is 1, the attacker may gain 1 strain token to change 1 of their %HIT% results to a %CRIT% result."""
+        "General Grievous":
+           display_name: """General Grievous"""
+           text: """While you defend or perform an attack, if there is a friendly Droid ship at range 0-1 of the defender, that ship may suffer 1 %HIT%. If it does, you may add 1 %HIT% or 1 %EVADE% result."""
+        "Kalani":
+           display_name: """Kalani"""
+           text: """<strong>Action:</strong> Spend 1 %CHARGE% and gain 1 stress token to choose an obstacle at range 0-3. Place 1 DRK-1 Probe Droid at range 1 of the chosen obstacle, without overlapping any objects."""
+        "Nute Gunray":
+           display_name: """Nute Gunray"""
+           text: """While you defend or perform an attack, if there are 2 or more friendly calculating ships at range 0-1 of you, you may roll 1 additional die. While you defend, if there are no friendly calculating ships in the attack arc, you cannot modify your dice."""
+        "Nuvo Vindi":
+           display_name: """Nuvo Vindi"""
+           text: """<strong>Setup:</strong> After placing forces, choose up to 3 friendly Droid ships. Each chosen Droid ship is equipped with a 'Deadman's Switch' upgrade."""
+        "Rune Haako":
+           display_name: """Rune Haako"""
+           text: """At the start of the Engagement Phase, you may choose an enemy ship at range 1-2 in your firing arc. That ship may transfer all its green tokens to you. If you don't gain any green tokens this way, you may coordinate."""
 
         # Battle of Yavin Pilots
         "Han Solo (BoY)":
@@ -3772,6 +3843,60 @@ exportObj.cardLoaders.English = () ->
         "Burst Laser Turret":
            display_name: """Burst Laser Turret"""
            text: """<strong>Attack:</strong> Spend 1 %CHARGE%. You may spend 1 %CHARGE% to roll 1 additional attack die to a maximum of 3."""
+        "Heavy Twin Laser Turret":
+           display_name: """Heavy Twin Laser Turret"""
+           text: """While you perform a primary attack at range 2-3, you may roll 1 additional die. If you do and the attack hits, the defender suffers 1 %HIT% damage, then cancel all dice results; if the attack misses, you may perform the same attack as a bonus attack against the same target."""
+        "Power Diverted":
+           display_name: """Power Diverted"""
+           text: """<strong>Turrets:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform primary attacks at range 1. %LINEBREAK% After you gain a disarm token, you may flip this card. %LINEBREAK% <strong>Ordinance:</strong> %LINEBREAK% While you have exactly 1 disarm token, you can still perform %MISSILE% and %TORPEDO% attacks against enemies you have locked. If you do, you can only modify your dice by spending your lock. %LINEBREAK% After you gain a disarm token, you may flip this card."""
+        "Defense-Assist MGK-300":
+           display_name: """Defense-Assist MGK-300"""
+           text: """While you defend, during the Neutralize Results step, if you are reinforced and the attacker is in the %FULLFRONTARC% or %FULLREARARC% matching your reinforce token, you may change 1 of the attacker's %CRIT% results to a %HIT% result."""
+        "Crosshair":
+           display_name: """Crosshair"""
+           text: """While you perform a primary attack against a ship you have locked, you may spend 2 %CHARGE%. While you perform a primary attack, if all your %CHARGE% are inactive, before the Neutralize Results step, you may gain 1 strain token to cancel 1 %EVADE% result."""
+        "Echo":
+           display_name: """Echo"""
+           text: """During the System Phase, you may spend 2 %CHARGE%. At the start of the Engagement Phase, if all your %CHARGE% are inactive, you may gain 1 strain token to jam an enemy ship at range 1 of you, or an enemy ship at range 1-3 of you that you have locked."""
+        "Gonky":
+           display_name: """Gonky"""
+           text: """After you perform a %REINFORCE% action, if you are not shielded, you may spend 2 %CHARGE% and gain 1 strain token to recover 1 shield."""
+        "Hunter":
+           display_name: """Hunter"""
+           text: """While you perform a %LOCK% action, you may gain 1 strain token to ignore range restrictions."""
+        "Omega":
+           display_name: """Omega"""
+           text: """After you activate, you may spend 2 %CHARGE% to remove 1 non-lock red token. %LINEBREAK% At the end of the End Phase, you may transfer 1 non-lock red token from a friendly ship at range 1-2 to you. If you do, recover 1 %CHARGE%."""
+        "Tech":
+           display_name: """Tech"""
+           text: """After you perform a %REINFORCE% action, you may gain 1 deplete token to repair a faceup damage card. If you do, and that card has the Ship trait, repair that card again."""
+        "The Marauder":
+           display_name: """The Marauder"""
+           text: """You are not considered depleted or strained unless you have 2 or more deplete or strain tokens, respectively. (You still remove 1 deplete and 1 strain token after you execute a blue maneuver)."""
+        "Wrecker":
+           display_name: """Wrecker"""
+           text: """After an enemy ship at range 0-1 defends, if it spent at least 1 green token and you are not strained, you may gain 1 strain token to assign that ship 1 strain token."""
+        "Admiral Trench":
+           display_name: """Admiral Trench"""
+           text: """After a friendly ship at range 0-2 defends, if the attacker was not in the defender's firing arc, you may spend 1 %CHARGE%. If you do, that friendly ship may perform a %BARRELROLL% or %BOOST% action on its action bar."""
+        "Lapiz Cutter":
+           display_name: """Lapiz Cutter"""
+           text: """"""
+        "Nute Gunray":
+           display_name: """Nute Gunray"""
+           text: """While you defend or perform an attack, you may spend 1 calculate token from a friendly ship at range 0-1 without the <strong>Independent Calculations</strong> ship ability, to change 1 of your %FOCUS% results to an %EVADE% or %HIT% result. After you defend, if there are no calculating friendly ships in the attacking arc, gain 1 strain token."""
+        "Poggle the Lesser":
+           display_name: """Poggle the Lesser"""
+           text: """While a friendly Droid or Nantex-class Starfighter performs a primary attack against an enemy in your %FRONTARC%, if the attacker is not stressed, they may change 1 %HIT% result to a %CRIT% result."""
+        "Rune Haako":
+           display_name: """Rune Haako"""
+           text: """Before you engage, if your revealed maneuver is white or red, you may choose a friendly ship inside your firing arc and transfer any number of their green tokens to you. For each green token transferred, that ship may remove 1 non-lock red token."""
+        "Wat Tambor":
+           display_name: """Wat Tambor"""
+           text: """After a friendly Droid ship at range 1-2 is destroyed, before it is removed, you may spend 1 %CHARGE%. If you do, that ship may perform a bonus attack."""
+        "Sarnath":
+           display_name: """Sarnath"""
+           text: """After a friendly ship at range 0-3 with %CALCULATE% on its action bar performs an attack, if the attack missed, you may spend 1 %CHARGE%. If you do, a friendly ship at range 0-1 of the attacker may gain a calculate token."""
 
 
         # Epic upgrades
@@ -4417,6 +4542,27 @@ exportObj.cardLoaders.English = () ->
         "Enduring Limitations":
            display_name: "Enduring Limitations"
            text: """At the end of the Activation Phase, if you have 3 or more stress tokens, you must remove 1 stress token and suffer 1 %HIT% damage."""
+        "Powered Up":
+           display_name: "Powered Up"
+           text: """While you defend, if you are shielded, you may roll 1 additional defense die."""
+        "Stunt Flyer":
+           display_name: "Stunt Flyer"
+           text: """After you reveal a turn [%TURNLEFT% or %TURNRIGHT%] maneuver, you may spend 2 %CHARGE% to perform that maneuver as a sideslip."""
+        "Modified Ailerons":
+           display_name: "Modified Ailerons"
+           text: """Before you reveal your dial, if you are not stressed, you may boost or barrel roll."""
+        "Made for Applause":
+           display_name: "Made for Applause"
+           text: """After you fully execute a blue maneuver, you may perform a %BOOST% action. After you fully execute a white maneuver, you may perform a %BARRELROLL% action."""
+        "Made for Speed":
+           display_name: "Made for Speed"
+           text: """After you perform a %SLAM% action, if you fully executed the maneuver, you may perform a red %BOOST% or red %BARRELROLL% action."""
+        "Automated Cannons":
+           display_name: "Automated Cannons"
+           text: """After you perform an action, you may perform a red %ROTATEARC% action. You can only rotate your %SINGLETURRETARC% to your %FRONTARC% or %REARARC%. You must treat the %FRONTARC% requirement of your equipped %CANNON% upgrades as %SINGLETURRETARC%."""
+        "Network Crash":
+           display_name: "Network Crash"
+           text: """After you are destroyed, all friendly ships with <strong>Networked Calculations</strong> at range 0-2 gain 1 stress token."""
 
     damage_translations =
         "Panicked Pilot":

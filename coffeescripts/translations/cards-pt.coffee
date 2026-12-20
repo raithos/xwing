@@ -176,7 +176,7 @@ exportObj.translations.Português =
         "Intro Card YASB": """
                     <h2>YASB para Jogo de Miniaturas X-Wing</h2>
                     <p>YASB (Yet Another Squad Builder) é um construtor de esquadrões simples e rápido para o Jogo de Miniaturas X-Wing. Para mais informações sobre os recursos do jogo, visite <a href="https://xwhub.com/">XW Hub</a>.</p>
-                    <p>Versão XWA: 50P-2.0</p>
+                    <p>Versão XWA: 50P-2.2</p>
                     <br><a href="https://yasb.app/old/">Link para os pontos anteriores.</a>
                     <br><a href="https://yasb.app/AMG/">Link para os últimos pontos da AMG.</a>
                     <br><a href="https://raithos.github.io/">Link para os últimos pontos do 2.0.</a></p>
