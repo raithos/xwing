@@ -13079,8 +13079,8 @@ exportObj.basicCardData = ->
             faction: "Scum and Villainy"
             ship: "Rogue-class Starfighter"
             skill: 5
-            points: 13
-            loadout: 17
+            points: 11
+            loadout: 13
             keyword: ["Bounty Hunter"]
             slots: [
                 "Talent"
@@ -13189,8 +13189,8 @@ exportObj.basicCardData = ->
             ship: "Rogue-class Starfighter"
             skill: 5
             charge: 1
-            points: 12
-            loadout: 13
+            points: 13
+            loadout: 17
             keyword: ["Bounty Hunter"]
             slots: [
                 "Talent"
