@@ -13090,7 +13090,6 @@ exportObj.basicCardData = ->
                 "Illicit"
                 "Modification"
                 "Modification"
-                "Title"
             ]
         }
         {
@@ -13200,6 +13199,7 @@ exportObj.basicCardData = ->
                 "Illicit"
                 "Modification"
                 "Modification"
+                "Title"
             ]
         }
         {
