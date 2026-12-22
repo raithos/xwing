@@ -1812,7 +1812,7 @@ exportObj.cardLoaders.English = () ->
         '"Thunderclap"':
            display_name: """“Thunderclap”"""
            text: """After you perform a %CANNON% attack, you may gain 1 ion token to perform a bonus primary attack against the same target."""
-        '"Tormentor" ':
+        '"Tormentor"':
            display_name: """“Tormentor”"""
            text: """While you peform a %CANNON% attack, you may treat the %BULLSEYEARC% requirement as %SINGLETURRETARC% for that attack. If you do, treat the range requirement as 2."""
         "Hunter":
