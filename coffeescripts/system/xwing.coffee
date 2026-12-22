@@ -3495,7 +3495,7 @@ class exportObj.SquadBuilder
                         for pilotName in r[1]
                             text += commaTemp + " #{pilotName}"
                             commaTemp = exportObj.translate('restrictions', " or ")
-                    when "Keyword"
+                    when "SquadKeyword"
                         text = exportObj.translate('restrictions', " Squad Including") + " #{r[1]}"
                     when "FactionOrKeyword"
                         othertext += comma + exportObj.translate('faction', "#{r[2]}")
@@ -5082,7 +5082,7 @@ class Ship
                     when "IsPilot"
                         cleanedlist = (word.toLowerCase().replace(/\s+/g, '') for word in r[1])
                         if not (@pilot.canonical_name in cleanedlist) then return false
-                    when "Keyword"
+                    when "SquadKeyword"
                         if not @checkListForKeyword(r[1]) then return false
                     when "FactionOrKeyword"
                         if not (@pilot.faction == r[2] or @checkListForKeyword(r[1])) then return false

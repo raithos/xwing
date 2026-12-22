@@ -22502,7 +22502,7 @@ exportObj.basicCardData = ->
             charge: 2
             slot: "Crew"
             restrictions: [
-                ["Keyword", "Bad Batch"]
+                ["SquadKeyword", "Bad Batch"]
             ]
         }
         {
