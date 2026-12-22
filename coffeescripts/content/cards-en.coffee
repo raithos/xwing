@@ -35,7 +35,7 @@ exportObj.translations.English =
         "Initiative": "Initiative"
         "Agility": "Agility"
         "Non-Limited": "Non-Limited"
-        " or Squad Including": " or Squad Including"
+        " Squad Including": " Squad Including"
         " or ": " or "
         "Pilot is": "Pilot is"
         "Ship": "Ship"

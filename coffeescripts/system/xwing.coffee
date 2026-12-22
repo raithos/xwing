@@ -3487,17 +3487,19 @@ class exportObj.SquadBuilder
             for r in card_restrictions
                 switch r[0]
                     when "FactionOrUnique"
-                        othertext += comma + exportObj.translate('faction', "#{r[2]}")                
-                        uniquetext = exportObj.translate('restrictions', " or Squad Including") + " #{r[1]}"
+                        othertext += comma + exportObj.translate('faction', "#{r[2]}")
+                        uniquetext = exportObj.translate('restrictions', " or ") + exportObj.translate('restrictions', " Squad Including") + " #{r[1]}"
                     when "IsPilot"
                         text += comma + exportObj.translate('restrictions', "Pilot is")
                         commaTemp = ""
                         for pilotName in r[1]
                             text += commaTemp + " #{pilotName}"
                             commaTemp = exportObj.translate('restrictions', " or ")
+                    when "Keyword"
+                        text = exportObj.translate('restrictions', " Squad Including") + " #{r[1]}"
                     when "FactionOrKeyword"
-                        othertext += comma + exportObj.translate('faction', "#{r[2]}")                
-                        uniquetext = exportObj.translate('restrictions', " or Squad Including") + " #{r[1]}"
+                        othertext += comma + exportObj.translate('faction', "#{r[2]}")
+                        uniquetext = exportObj.translate('restrictions', " or ") + exportObj.translate('restrictions', " Squad Including") + " #{r[1]}"
                     when "Base"
                         for b, index in r
                             if b == "Base" 
@@ -5080,6 +5082,8 @@ class Ship
                     when "IsPilot"
                         cleanedlist = (word.toLowerCase().replace(/\s+/g, '') for word in r[1])
                         if not (@pilot.canonical_name in cleanedlist) then return false
+                    when "Keyword"
+                        if not @checkListForKeyword(r[1]) then return false
                     when "FactionOrKeyword"
                         if not (@pilot.faction == r[2] or @checkListForKeyword(r[1])) then return false
                     when "Base"
